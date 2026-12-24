@@ -1,7 +1,7 @@
 # Autonomous Navigation System for a Quadruped Robot for Package Transportation
 
 Study project, Technische Hochschule Deggendorf, Germany  
-October 2025 to January 2026
+October 2025 to February 2026
 
 [Deutsch](#deutsch)
 
@@ -26,7 +26,7 @@ I led a team of six students in developing a navigation system that guides a fou
 |---|---|
 | ![Sensors and controllers on a breadboard](images/sensor-kit.png) | ![Wiring diagram of the sensor kit](images/wiring-diagram.png) |
 
-The test kit also includes a LiDAR sensor and a camera module. The two programs below navigate with GPS, orientation and ultrasonic data.
+The kit also includes a LiDAR sensor for detecting obstacles at longer distances and a camera module. The two programs below cover navigation with GPS, orientation and ultrasonic data; the LiDAR part is not included.
 
 ## Code
 
