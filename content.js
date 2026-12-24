@@ -36,6 +36,21 @@ const projects = [
     grade: { en: "Grade: 1.0 (the best possible grade in Germany)", de: "Note: 1,0" },
     link: "https://github.com/arunpr-10/vr-street-crossing"
   },
+  {
+    when: { en: "Study project, March 2025 to June 2025", de: "Studienprojekt, März 2025 bis Juni 2025" },
+    name: { en: "Collapsible core for injection moulding", de: "Faltkern für das Spritzgießen" },
+    text: {
+      en: "Plastic parts with internal locking edges are difficult to remove from a rigid mould core. As a team, we worked on a square collapsible core that folds inwards after moulding, so that the finished part can be ejected without damage.",
+      de: "Manche Kunststoffteile haben innen Kanten. Man kann sie nur schwer von einem normalen Kern nehmen. Wir haben im Team an einem Faltkern gearbeitet. Er wird nach dem Spritzgießen kleiner, und man kann das Teil leicht herausnehmen."
+    },
+    points: [
+      { en: "Presented the core as a 3D CAD assembly with a core pin, four side segments, four sliding guides and a base plate.", de: "Wir haben den Kern als 3D-CAD-Modell mit allen Teilen gezeigt." },
+      { en: "Defined how far the core must collapse to release the part.", de: "Wir haben festgelegt, wie viel kleiner der Kern werden muss." },
+      { en: "Explained the movement of the core and the ejection of the part in an animated video.", de: "In einem Video mit Animationen haben wir die Bewegung erklärt." }
+    ],
+    grade: { en: "Grade: 2.0", de: "Note: 2,0" },
+    link: "https://github.com/arunpr-10/collapsible-core-injection-molding"
+  },
 ];
 const coursework = [
   { en: "Cyber-Physical Systems", de: "Cyber-physische Systeme" },
