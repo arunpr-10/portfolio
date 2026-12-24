@@ -1,4 +1,4 @@
-# MEMS-Mikrofone
+# Vergleich von kapazitiven und piezoelektrischen MEMS-Mikrofonen
 
 [English](README.md) | **Deutsch**
 

@@ -1,4 +1,4 @@
-# MEMS microphones
+# Comparison of Capacitive and Piezoelectric MEMS Microphones
 
 **English** | [Deutsch](README.de.md)
 

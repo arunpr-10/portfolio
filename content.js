@@ -15,7 +15,7 @@ const projects = [
       { en: "Made the outdoor navigation tests traceable by documenting the test procedures and results in reports written in Microsoft Word.", de: "Man kann die Tests im Freien gut nachvollziehen, weil ich den Ablauf und die Ergebnisse in Berichten dokumentiert habe." }
     ],
     tools: "Unitree Go2, ESP32, Arduino (C++), LiDAR, IMU, GNSS",
-    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/quadruped-autonomous-navigation"
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/1-quadruped-robot"
   },
   {
     when: { en: "March 2025 to June 2025", de: "März 2025 bis Juni 2025" },
@@ -30,7 +30,7 @@ const projects = [
       { en: "Created a realistic street scene by integrating 3D models of the campus and adapting the camera to each user's movements.", de: "Die Straße wirkt realistisch, weil ich 3D-Modelle vom Campus eingebaut und die Kamera an die Bewegungen angepasst habe." }
     ],
     tools: "Unity, Meta Quest 3, Meta XR SDK",
-    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/vr-street-crossing"
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/2-vr-street-crossing"
   },
   {
     when: { en: "March 2025 to June 2025", de: "März 2025 bis Juni 2025" },
@@ -44,11 +44,11 @@ const projects = [
       { en: "Made the mechanism easy to understand by explaining every movement of the core in an animated video with 3D CAD models.", de: "Man versteht den Mechanismus leicht, weil wir jede Bewegung in einem Video mit 3D-CAD-Modellen erklärt haben." }
     ],
     grade: { en: "Grade: 2.0", de: "Note: 2,0" },
-    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/collapsible-core-injection-molding"
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/3-collapsible-core"
   },
   {
     when: { en: "October 2024 to January 2025", de: "Oktober 2024 bis Januar 2025" },
-    name: { en: "MEMS microphones", de: "MEMS-Mikrofone" },
+    name: { en: "Comparison of Capacitive and Piezoelectric MEMS Microphones", de: "Vergleich von kapazitiven und piezoelektrischen MEMS-Mikrofonen" },
     text: {
       en: "MEMS microphones are tiny sound sensors found in phones, headphones and hearing aids. As a team of six, we compared the two main types, capacitive and piezoelectric, and examined how they can be improved.",
       de: "MEMS-Mikrofone sind sehr kleine Mikrofone. Man findet sie zum Beispiel in Handys und Kopfhörern. Wir haben in einem Team von sechs Studenten zwei Arten verglichen: kapazitive und piezoelektrische Mikrofone."
@@ -58,7 +58,7 @@ const projects = [
       { en: "Visualised how a microscopic cantilever beam bends under sound pressure by building a simple simulation model in MATLAB.", de: "Wir haben gezeigt, wie sich ein sehr kleiner Balken durch Schall bewegt, indem wir ein Modell in MATLAB erstellt haben." }
     ],
     tools: "MATLAB",
-    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/mems-microphone"
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/4-mems-microphones"
   },
 ];
 const coursework = [
