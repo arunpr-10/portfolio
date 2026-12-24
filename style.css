@@ -54,3 +54,12 @@ ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,
 }
 @media print{.bar,.links{display:none}}
 .repo,.grade{font-weight:600}
+/* On wide screens the dates sit in the left column, below the section name and level with the title */
+@media(min-width:801px){
+ section article:has(>.date){display:grid;grid-template-columns:240px minmax(0,1fr);gap:0 40px;margin-left:-280px;align-items:baseline}
+ section article:has(>.date)>*{grid-column:2}
+ section article:has(>.date)>.date{grid-column:1;grid-row:1;margin:0;font-size:1rem}
+ section article:has(>.date)>h3,section article:has(>.date)>div{grid-row:1;margin-top:0}
+ section article:has(>.date):first-of-type{padding-top:36px}
+ #experience article>p:not(.date),.projects article>p:not(.date){justify-self:start}
+}
