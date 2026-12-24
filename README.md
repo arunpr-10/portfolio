@@ -11,6 +11,7 @@ My personal portfolio website in English and German, built with plain HTML, CSS 
 - [Autonomous Navigation System for a Quadruped Robot for Package Transportation](projects/quadruped-autonomous-navigation)
 - [Virtual reality street crossing](projects/vr-street-crossing)
 - [Collapsible core for injection moulding](projects/collapsible-core-injection-molding)
+- [MEMS microphones](projects/mems-microphone)
 - [Compressor rotor vibration analysis (bachelor's thesis)](projects/compressor-rotor-vibration)
 
 ## Update the content

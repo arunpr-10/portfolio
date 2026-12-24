@@ -51,6 +51,21 @@ const projects = [
     grade: { en: "Grade: 2.0", de: "Note: 2,0" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/collapsible-core-injection-molding"
   },
+  {
+    when: { en: "Study project, October 2024 to January 2025", de: "Studienprojekt, Oktober 2024 bis Januar 2025" },
+    name: { en: "MEMS microphones", de: "MEMS-Mikrofone" },
+    text: {
+      en: "MEMS microphones are tiny sound sensors found in phones, headphones and hearing aids. As a team of six, we compared the two main types, capacitive and piezoelectric, and examined how they can be improved.",
+      de: "MEMS-Mikrofone sind sehr kleine Mikrofone. Man findet sie zum Beispiel in Handys und Kopfhörern. Wir haben in einem Team von sechs Studenten zwei Arten verglichen: kapazitive und piezoelektrische Mikrofone."
+    },
+    points: [
+      { en: "Compared both types in terms of sensitivity, noise, robustness and power consumption.", de: "Wir haben Empfindlichkeit, Rauschen, Robustheit und Stromverbrauch verglichen." },
+      { en: "Reviewed current research on new materials, designs and applications.", de: "Wir haben neue Materialien, Designs und Anwendungen recherchiert." },
+      { en: "Modelled the bending of a microscopic cantilever beam under sound pressure in MATLAB.", de: "Mit MATLAB haben wir berechnet, wie sich ein kleiner Balken durch Schall bewegt." }
+    ],
+    tools: "MATLAB",
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/mems-microphone"
+  },
 ];
 const coursework = [
   { en: "Cyber-Physical Systems", de: "Cyber-physische Systeme" },
