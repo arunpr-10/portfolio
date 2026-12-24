@@ -1,9 +1,9 @@
-# Virtual reality street crossing
+# Pedestrian Perspective: Immersive Street Crossing in Virtual Reality
 
 **English** | [Deutsch](README.de.md)
 
 Study project, Technische Hochschule Deggendorf, Germany  
-March 2025 to June 2025  
+March 2025 to July 2025  
 Grade: 1.0 (the best possible grade in Germany)
 
 I led a team of seven students in developing a simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic.

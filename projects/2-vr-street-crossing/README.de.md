@@ -1,9 +1,9 @@
-# Straße überqueren in Virtual Reality
+# Aus der Sicht von Fußgängern: Straße überqueren in Virtual Reality
 
 [English](README.md) | **Deutsch**
 
 Studienprojekt, Technische Hochschule Deggendorf, Deutschland  
-März 2025 bis Juni 2025  
+März 2025 bis Juli 2025  
 Note: 1,0
 
 Ich habe ein Team von sieben Studenten geleitet. Wir haben einen Simulator entwickelt. Man trägt eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen.

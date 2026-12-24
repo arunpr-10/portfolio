@@ -18,8 +18,8 @@ const projects = [
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/1-quadruped-robot"
   },
   {
-    when: { en: "March 2025 to June 2025", de: "März 2025 bis Juni 2025" },
-    name: { en: "Virtual reality street crossing", de: "Straße überqueren in Virtual Reality" },
+    when: { en: "March 2025 to July 2025", de: "März 2025 bis Juli 2025" },
+    name: { en: "Pedestrian Perspective: Immersive Street Crossing in Virtual Reality", de: "Aus der Sicht von Fußgängern: Straße überqueren in Virtual Reality" },
     text: {
       en: "A simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic.",
       de: "In diesem Simulator trägt man eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen."
