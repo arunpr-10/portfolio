@@ -108,30 +108,11 @@ const skills = [
   },
 ];
 
-// Each soft skill has a short example that shows it.
 const softSkills = [
-  {
-    name: { en: "Team leadership", de: "Teamleitung" },
-    text: { en: "Led two student project teams of six and seven people.", de: "Ich habe zwei Teams mit sechs und sieben Studenten geleitet." }
-  },
-  {
-    name: { en: "Initiative", de: "Eigeninitiative" },
-    text: { en: "Introduced a defect tracker independently to improve drawing quality.", de: "Ich habe selbstständig eine Fehlerliste eingeführt." }
-  },
-  {
-    name: { en: "Collaboration", de: "Zusammenarbeit" },
-    text: { en: "Worked with international and cross-functional teams.", de: "Ich habe mit internationalen Teams und anderen Abteilungen gearbeitet." }
-  },
-  {
-    name: { en: "Communication", de: "Kommunikation" },
-    text: { en: "Took part in design reviews with suppliers and external vendors.", de: "Ich habe mit Lieferanten und externen Firmen über Konstruktionen gesprochen." }
-  },
-  {
-    name: { en: "Analytical thinking", de: "Analytisches Denken" },
-    text: { en: "Compared simulation results to assess the vibration of a compressor rotor.", de: "Ich habe Simulationen verglichen und die Schwingungen von einem Rotor bewertet." }
-  },
-  {
-    name: { en: "Structured working", de: "Strukturiertes Arbeiten" },
-    text: { en: "Documented test procedures and results in traceable reports.", de: "Ich habe Tests und Ergebnisse klar in Berichten dokumentiert." }
-  },
+  { en: "Team leadership", de: "Teamleitung" },
+  { en: "Initiative", de: "Eigeninitiative" },
+  { en: "Collaboration", de: "Zusammenarbeit" },
+  { en: "Communication", de: "Kommunikation" },
+  { en: "Analytical thinking", de: "Analytisches Denken" },
+  { en: "Structured working", de: "Strukturiertes Arbeiten" },
 ];
