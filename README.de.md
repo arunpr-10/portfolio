@@ -2,8 +2,6 @@
 
 [English](README.md) | **Deutsch**
 
-Meine persönliche Portfolio-Website auf Deutsch und Englisch. Sie besteht nur aus HTML, CSS und JavaScript.
-
 **Website:** https://arunpr-10.github.io/portfolio/?lang=de
 
 ## Projekte
