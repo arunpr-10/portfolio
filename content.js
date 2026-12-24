@@ -33,22 +33,23 @@ const projects = [
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/2-vr-street-crossing"
   },
   {
-    when: { en: "March 2025 to June 2025", de: "März 2025 bis Juni 2025" },
-    name: { en: "Collapsible core for injection moulding", de: "Faltkern für das Spritzgießen" },
+    when: { en: "March 2025 to July 2025", de: "März 2025 bis Juli 2025" },
+    name: { en: "Collapsible Core for Injection Molding", de: "Faltkern für das Spritzgießen" },
     text: {
-      en: "Plastic parts with internal locking edges are difficult to remove from a rigid mould core. As a team, we worked on a square collapsible core that folds inwards after moulding, so that the finished part can be ejected without damage.",
+      en: "Plastic parts with internal locking edges are difficult to remove from a rigid mold core. As a team, we worked on a square collapsible core that folds inwards after molding, so that the finished part can be ejected without damage.",
       de: "Manche Kunststoffteile haben innen Kanten. Man kann sie nur schwer von einem normalen Kern nehmen. Wir haben im Team an einem Faltkern gearbeitet. Er wird nach dem Spritzgießen kleiner, und man kann das Teil leicht herausnehmen."
     },
     points: [
-      { en: "Planned a 20 percent collapse of the core by arranging four side segments and four sliding guides around a central core pin.", de: "Der Kern soll 20 Prozent kleiner werden. Dafür haben wir vier Seitenteile und vier Führungen um einen Kernstift geplant." },
-      { en: "Made the mechanism easy to understand by explaining every movement of the core in an animated video with 3D CAD models.", de: "Man versteht den Mechanismus leicht, weil wir jede Bewegung in einem Video mit 3D-CAD-Modellen erklärt haben." }
+      { en: "Designed and prototyped the collapsible core for injection molding by using 3D printing on an FDM machine.", de: "Wir haben den Faltkern konstruiert und einen Prototyp hergestellt, indem wir ihn mit einem FDM-3D-Drucker gedruckt haben." },
+      { en: "Validated the core functionality by using a multi-component CAD assembly in SolidWorks to simulate the core movement.", de: "Wir haben die Funktion geprüft, indem wir in SolidWorks die Bewegung mit einer Baugruppe aus mehreren Teilen simuliert haben." }
     ],
+    tools: { en: "SolidWorks, engineering drawing, FDM 3D printing", de: "SolidWorks, technische Zeichnungen, FDM-3D-Druck" },
     grade: { en: "Grade: 2.0", de: "Note: 2,0" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/3-collapsible-core"
   },
   {
     when: { en: "October 2024 to January 2025", de: "Oktober 2024 bis Januar 2025" },
-    name: { en: "Comparison of Capacitive and Piezoelectric MEMS Microphones", de: "Vergleich von kapazitiven und piezoelektrischen MEMS-Mikrofonen" },
+    name: { en: "Micro-Electro-Mechanical System (MEMS) Microphone", de: "Mikrofon als mikroelektromechanisches System (MEMS)" },
     text: {
       en: "MEMS microphones are tiny sound sensors found in phones, headphones and hearing aids. As a team of six, we compared the two main types, capacitive and piezoelectric, and examined how they can be improved.",
       de: "MEMS-Mikrofone sind sehr kleine Mikrofone. Man findet sie zum Beispiel in Handys und Kopfhörern. Wir haben in einem Team von sechs Studenten zwei Arten verglichen: kapazitive und piezoelektrische Mikrofone."
@@ -81,7 +82,9 @@ const skills = [
     group: { en: "Design and simulation", de: "Konstruktion und Simulation" },
     items: [
       { en: "CATIA V5", de: "CATIA V5" },
+      { en: "SolidWorks", de: "SolidWorks" },
       { en: "Technical drawings with GD&T", de: "Technische Zeichnungen mit GD&T" },
+      { en: "FDM 3D printing", de: "FDM-3D-Druck" },
       { en: "ANSYS Mechanical", de: "ANSYS Mechanical" },
       { en: "MATLAB", de: "MATLAB" }
     ]

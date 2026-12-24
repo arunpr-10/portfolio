@@ -31,7 +31,7 @@ fill("projects", projects, p => {
     card.append(Object.assign(el("ul", ...p.points.map(t => el("li", ...both(t)))), { className: "points" }));
   }
   if (p.grade) card.append(Object.assign(el("p", ...both(p.grade)), { className: "grade" }));
-  if (p.tools) card.append(Object.assign(el("p", p.tools), { className: "soft" }));
+  if (p.tools) card.append(Object.assign(el("p", ...(p.tools.en ? both(p.tools) : [p.tools])), { className: "soft" }));
   if (p.link) {
     // The German page of a project folder is README.de.md
     const german = p.link.replace("/tree/", "/blob/") + "/README.de.md";
