@@ -1,10 +1,10 @@
 # Virtual reality street crossing
 
+**English** | [Deutsch](README.de.md)
+
 Study project, Technische Hochschule Deggendorf, Germany  
 March 2025 to June 2025  
 Grade: 1.0 (the best possible grade in Germany)
-
-[Deutsch](#deutsch)
 
 I led a team of seven students in developing a simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic.
 
@@ -36,7 +36,3 @@ I led a team of seven students in developing a simulator in which users cross a 
 ## Credits
 
 The simulation uses third-party 3D models, animations and Unity assets, including Mixamo characters and a checkpoint-based car AI asset. They are not included in this repository.
-
-## Deutsch
-
-Ich habe ein Team von sieben Studenten geleitet. Wir haben einen Simulator entwickelt. Man trägt eine VR-Brille und geht über eine Straße mit viel Verkehr. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen. Es gibt drei Level, und jedes Level ist schwieriger.

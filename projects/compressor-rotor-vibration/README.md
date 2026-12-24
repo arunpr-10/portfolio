@@ -1,9 +1,9 @@
 # Compressor rotor vibration analysis
 
+**English** | [Deutsch](README.de.md)
+
 Bachelor's thesis, CSIR-National Aerospace Laboratories, Propulsion Division, Bengaluru, India  
 October 2021 to June 2022
-
-[Deutsch](#deutsch)
 
 This project investigated how small manufacturing deviations in the blades affect the vibration behaviour of an axial compressor rotor, a key component of aircraft engines. It was carried out in a student team.
 
@@ -34,9 +34,3 @@ Design data and numerical results are not included in this repository.
 ## Publication
 
 "Effect of Non-Uniform Blade Geometry on Vibration Characteristics of Compressor Rotor", paper NAPC2022-77, National Aerospace Propulsion Conference, IIT Bombay, December 2022.
-
-## Deutsch
-
-In meiner Bachelorarbeit haben wir den Rotor von einem Axialverdichter untersucht. Das ist ein wichtiger Teil von einem Flugzeugtriebwerk. Unsere Frage war: Wie ändern sich die Schwingungen, wenn die Schaufeln nicht ganz genau gefertigt sind?
-
-Wir haben den Rotor in CATIA V5 modelliert und die Schwingungen mit ANSYS Mechanical simuliert. Das Ergebnis: Die Abweichungen sind bei niedriger Drehzahl wichtiger als bei hoher Drehzahl.

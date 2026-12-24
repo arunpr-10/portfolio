@@ -1,9 +1,9 @@
 # Autonomous Navigation System for a Quadruped Robot for Package Transportation
 
+**English** | [Deutsch](README.de.md)
+
 Study project, Technische Hochschule Deggendorf, Germany  
 October 2025 to February 2026
-
-[Deutsch](#deutsch)
 
 I led a team of six students in developing a navigation system that guides a four-legged robot, the Unitree Go2, across our university campus to deliver mail between buildings. With this system, the robot walked from the post building to its destination while avoiding obstacles.
 
@@ -38,7 +38,3 @@ The kit also includes a LiDAR sensor for detecting obstacles at longer distances
 Before uploading, set your own `WIFI_NAME` and `WIFI_PASSWORD` at the top of the program. The waypoints are specific to the campus in Deggendorf.
 
 Required Arduino libraries: TinyGPSPlus, Adafruit GFX, Adafruit SSD1306, Adafruit BNO055, Adafruit MCP4728, Adafruit MCP23017.
-
-## Deutsch
-
-Ich habe ein Team von sechs Studenten geleitet. Wir haben ein Navigationssystem für einen Roboter mit vier Beinen entwickelt. Der Roboter soll auf dem Campus Post von einem Gebäude zum anderen bringen. Er benutzt GPS, einen Orientierungssensor und Ultraschallsensoren. Wenn ein Hindernis im Weg ist, bleibt er stehen und geht dann daran vorbei.

@@ -32,7 +32,12 @@ fill("projects", projects, p => {
   }
   if (p.grade) card.append(Object.assign(el("p", ...both(p.grade)), { className: "grade" }));
   if (p.tools) card.append(Object.assign(el("p", p.tools), { className: "soft" }));
-  if (p.link) card.append(el("p", Object.assign(el("a", ...both({ en: "Link to GitHub repository", de: "Link zum GitHub-Repository" })), { className: "repo", href: p.link })));
+  if (p.link) {
+    // The German page of a project folder is README.de.md
+    const german = p.link.replace("/tree/", "/blob/") + "/README.de.md";
+    card.append(el("p", ...[["en", "Link to GitHub repository", p.link], ["de", "Link zum GitHub-Repository", german]].map(([lang, text, href]) =>
+      Object.assign(el("a", text), { className: "repo", href, lang }))));
+  }
   if (p.image) card.append(Object.assign(el("img"), { src: p.image, alt: p.alt || "", loading: "lazy" }));
   return card;
 });

@@ -1,8 +1,8 @@
 # Arun Periyakaruppan: portfolio
 
-My personal portfolio website in English and German, built with plain HTML, CSS and JavaScript.
+**English** | [Deutsch](README.de.md)
 
-*Meine persönliche Portfolio-Website auf Englisch und Deutsch.*
+My personal portfolio website in English and German, built with plain HTML, CSS and JavaScript.
 
 **Website:** https://arunpr-10.github.io/portfolio/
 

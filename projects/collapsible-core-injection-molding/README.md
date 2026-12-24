@@ -1,10 +1,10 @@
 # Collapsible core for injection moulding
 
+**English** | [Deutsch](README.de.md)
+
 Study project, Technische Hochschule Deggendorf, Germany  
 March 2025 to June 2025  
 Team project, grade: 2.0
-
-[Deutsch](#deutsch)
 
 A core shapes the inside of a plastic part during injection moulding. If the part has internal features such as locking edges, a rigid core cannot be pulled out without damaging it. A collapsible core solves this problem: it folds inwards and releases the part.
 
@@ -35,7 +35,3 @@ The finished part can then be removed easily. This allows faster production and 
 - Switch housings with internal locking
 - Device housings with threads
 - Mobile phone holders
-
-## Deutsch
-
-Wir haben im Team an einem Faltkern für das Spritzgießen gearbeitet. Manche Kunststoffteile haben innen Kanten oder Gewinde. Ein normaler Kern kann diese Teile beschädigen. Der Faltkern wird nach dem Spritzgießen kleiner. So kann man das Teil leicht herausnehmen.
