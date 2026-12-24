@@ -86,5 +86,61 @@ const coursework = [
   { en: "Machine Learning for Engineers I", de: "Maschinelles Lernen für Ingenieure I" },
 ];
 const skills = [
-  // { en: "Skill name", de: "Name der Fähigkeit" },
+  {
+    group: { en: "Design and simulation", de: "Konstruktion und Simulation" },
+    items: [
+      { en: "CATIA V5", de: "CATIA V5" },
+      { en: "Technical drawings with GD&T", de: "Technische Zeichnungen mit GD&T" },
+      { en: "ANSYS Mechanical", de: "ANSYS Mechanical" },
+      { en: "MATLAB", de: "MATLAB" }
+    ]
+  },
+  {
+    group: { en: "Programming and electronics", de: "Programmierung und Elektronik" },
+    items: [
+      { en: "Arduino (C++)", de: "Arduino (C++)" },
+      { en: "ESP32", de: "ESP32" },
+      { en: "Sensors: IMU, GNSS, LiDAR, ultrasonic", de: "Sensoren: IMU, GNSS, LiDAR, Ultraschall" },
+      { en: "VBA", de: "VBA" },
+      { en: "Unity", de: "Unity" },
+      { en: "AI coding agents", de: "KI-Programme für das Programmieren" }
+    ]
+  },
+  {
+    group: { en: "Quality and documentation", de: "Qualität und Dokumentation" },
+    items: [
+      { en: "ISO 13485", de: "ISO 13485" },
+      { en: "SAP Engineering Control Center", de: "SAP Engineering Control Center" },
+      { en: "Microsoft Excel", de: "Microsoft Excel" },
+      { en: "Microsoft Word", de: "Microsoft Word" }
+    ]
+  },
+];
+
+// Each soft skill has a short example that shows it.
+const softSkills = [
+  {
+    name: { en: "Team leadership", de: "Teamleitung" },
+    text: { en: "Led two student project teams of six and seven people.", de: "Ich habe zwei Teams mit sechs und sieben Studenten geleitet." }
+  },
+  {
+    name: { en: "Initiative", de: "Eigeninitiative" },
+    text: { en: "Introduced a defect tracker independently to improve drawing quality.", de: "Ich habe selbstständig eine Fehlerliste eingeführt." }
+  },
+  {
+    name: { en: "Collaboration", de: "Zusammenarbeit" },
+    text: { en: "Worked with international and cross-functional teams.", de: "Ich habe mit internationalen Teams und anderen Abteilungen gearbeitet." }
+  },
+  {
+    name: { en: "Communication", de: "Kommunikation" },
+    text: { en: "Took part in design reviews with suppliers and external vendors.", de: "Ich habe mit Lieferanten und externen Firmen über Konstruktionen gesprochen." }
+  },
+  {
+    name: { en: "Analytical thinking", de: "Analytisches Denken" },
+    text: { en: "Compared simulation results to assess the vibration of a compressor rotor.", de: "Ich habe Simulationen verglichen und die Schwingungen von einem Rotor bewertet." }
+  },
+  {
+    name: { en: "Structured working", de: "Strukturiertes Arbeiten" },
+    text: { en: "Documented test procedures and results in traceable reports.", de: "Ich habe Tests und Ergebnisse klar in Berichten dokumentiert." }
+  },
 ];

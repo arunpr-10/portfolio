@@ -22,7 +22,8 @@ function fill(id, items, make) {
   s.lastElementChild.append(...items.map(make));
 }
 fill("coursework", coursework, t => el("li", ...both(t)));
-fill("skills", skills, t => el("li", ...both(t)));
+fill("skills", skills, g => el("article", el("h3", ...both(g.group)), Object.assign(el("ul", ...g.items.map(t => el("li", ...both(t)))), { className: "tags" })));
+fill("softskills", softSkills, t => el("article", el("h3", ...both(t.name)), el("p", ...both(t.text))));
 fill("projects", projects, p => {
   const card = el("article", el("h3", ...both(p.name)), el("p", ...both(p.text)));
   if (p.when) card.prepend(Object.assign(el("p", ...both(p.when)), { className: "when" }));
