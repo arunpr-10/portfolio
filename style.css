@@ -22,8 +22,6 @@ nav{display:flex;gap:28px}nav a{text-decoration:none;padding:6px 0}
 .hero{display:grid;grid-template-columns:1fr 260px;gap:56px;align-items:center;padding:64px 0 88px}
 .hero img{display:block;width:100%;height:auto;border-radius:4px}
 .hero p{font-size:1.25rem;margin:26px 0 32px;max-width:29em}
-.links{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;font-weight:600}
-.main{background:var(--ink);color:#fff;text-decoration:none;padding:12px 24px;border-radius:4px}.main:hover{background:var(--accent);color:#fff}
 section{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px 40px;border-top:1px solid var(--line);padding:48px 0}
 section[hidden]{display:none}
 #about p{max-width:38em}
@@ -38,7 +36,7 @@ section[hidden]{display:none}
 .projects p{margin-top:16px;max-width:38em}.projects .when{color:var(--soft);margin:0 0 8px}
 .projects img{display:block;width:100%;height:auto;border-radius:4px;margin-top:28px}
 .skills{display:grid;gap:30px}.skills h3{font-size:1.1rem}h4{font-weight:600;line-height:1.3}
-.hero p.about{font-size:1rem;color:var(--soft);margin:-12px 0 32px;max-width:36em}
+.hero p.about{font-size:1.125rem;color:var(--soft);margin:22px 0 28px;max-width:36em}
 #coursework{margin-top:14px}#coursework h4{font-size:1rem}.subjects{display:block;margin-top:4px;font-size:1rem;line-height:1.65;color:var(--soft)}.subjects li{display:inline;padding:0;border:0;line-height:inherit}.subjects li:not(:last-child)::after{content:" · "}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.tags li{border:1px solid var(--line);border-radius:4px;padding:6px 14px}
 .edu{display:grid;gap:48px}.edu article{display:grid;gap:4px}
@@ -50,7 +48,7 @@ ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,
  section,.edu article{grid-template-columns:minmax(0,1fr)}section{padding:36px 0}
  .contact{font-size:1.05rem}
 }
-@media print{.bar,.links{display:none}}
+@media print{.bar{display:none}}
 .repo,.grade{font-weight:600}
 /* On wide screens the dates sit in the left column, below the section name and level with the title */
 @media(min-width:801px){
