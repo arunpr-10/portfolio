@@ -16,7 +16,7 @@ My personal portfolio website in English and German, built with plain HTML, CSS 
 
 ## Update the content
 
-- `content.js`: projects, master's subjects, skills and soft skills, each in English and German
+- `content.js`: study projects, master's subjects, skills and soft skills, each in English and German
 - `index.html`: introduction, work experience, education and contact links
 - `photo.jpg`: portrait
 

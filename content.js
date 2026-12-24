@@ -2,7 +2,7 @@
 // A section stays hidden while its list is empty.
 const projects = [
   {
-    when: { en: "Study project, October 2025 to February 2026", de: "Studienprojekt, Oktober 2025 bis Februar 2026" },
+    when: { en: "October 2025 to February 2026", de: "Oktober 2025 bis Februar 2026" },
     name: { en: "Autonomous Navigation System for a Quadruped Robot for Package Transportation", de: "Autonomes Navigationssystem für einen vierbeinigen Roboter zum Transport von Paketen" },
     text: {
       en: "I led a team of six students in developing a navigation system that guides a four-legged robot, the Unitree Go2, across our university campus to deliver mail between buildings. With this system, the robot walked from the post building to its destination while avoiding obstacles.",
@@ -13,7 +13,7 @@ const projects = [
       { en: "Deployed the sensor electronics of the robot by completing the wiring between the sensors, the controllers and the display.", de: "Ich habe die Elektronik für den Roboter aufgebaut und die Kabel zwischen Sensoren, Controllern und Display angeschlossen." },
       { en: "Planned the walking route by defining the waypoints that guide the robot from an open area to the post building on campus.", de: "Ich habe den Weg für den Roboter geplant. Wegpunkte führen ihn von einer freien Fläche auf dem Campus bis zur Poststelle." },
       { en: "Developed the obstacle avoidance with ultrasonic sensors, so that the robot stops, checks both sides and walks around objects.", de: "Ich habe die Erkennung von Hindernissen mit Ultraschall entwickelt. Der Roboter stoppt, prüft beide Seiten und geht vorbei." },
-      { en: "Extended the obstacle detection to longer distances by using a LiDAR sensor in addition to the ultrasonic sensors.", de: "Ich habe auch einen LiDAR-Sensor benutzt. Er erkennt Hindernisse, die weiter weg sind als bei den Ultraschallsensoren." },
+      { en: "Extended the obstacle detection to longer distances by using a LiDAR sensor in addition to the short-range ultrasonic sensors.", de: "Ich habe auch einen LiDAR-Sensor benutzt. Er erkennt Hindernisse, die weiter weg sind als bei den Ultraschallsensoren." },
       { en: "Optimised the robot's performance by using AI coding agents to analyse its behaviour during the detection of obstacles.", de: "Ich habe mit KI-Programmen für das Programmieren analysiert, wie der Roboter auf Hindernisse reagiert, und ihn so verbessert." },
       { en: "Made the outdoor navigation tests traceable by documenting the test procedures and results in reports written in Microsoft Word.", de: "Ich habe die Tests im Freien dokumentiert. Den Ablauf und die Ergebnisse kann man in Testberichten in Microsoft Word nachlesen." }
     ],
@@ -21,7 +21,7 @@ const projects = [
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/quadruped-autonomous-navigation"
   },
   {
-    when: { en: "Study project, March 2025 to June 2025", de: "Studienprojekt, März 2025 bis Juni 2025" },
+    when: { en: "March 2025 to June 2025", de: "März 2025 bis Juni 2025" },
     name: { en: "Virtual reality street crossing", de: "Straße überqueren in Virtual Reality" },
     text: {
       en: "I led a team of seven students in developing a simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic. Three levels gradually increase the speed and density of the vehicles.",
@@ -40,7 +40,7 @@ const projects = [
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/vr-street-crossing"
   },
   {
-    when: { en: "Study project, March 2025 to June 2025", de: "Studienprojekt, März 2025 bis Juni 2025" },
+    when: { en: "March 2025 to June 2025", de: "März 2025 bis Juni 2025" },
     name: { en: "Collapsible core for injection moulding", de: "Faltkern für das Spritzgießen" },
     text: {
       en: "Plastic parts with internal locking edges are difficult to remove from a rigid mould core. As a team, we worked on a square collapsible core that folds inwards after moulding, so that the finished part can be ejected without damage.",
@@ -55,7 +55,7 @@ const projects = [
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/collapsible-core-injection-molding"
   },
   {
-    when: { en: "Study project, October 2024 to January 2025", de: "Studienprojekt, Oktober 2024 bis Januar 2025" },
+    when: { en: "October 2024 to January 2025", de: "Oktober 2024 bis Januar 2025" },
     name: { en: "MEMS microphones", de: "MEMS-Mikrofone" },
     text: {
       en: "MEMS microphones are tiny sound sensors found in phones, headphones and hearing aids. As a team of six, we compared the two main types, capacitive and piezoelectric, and examined how they can be improved.",
