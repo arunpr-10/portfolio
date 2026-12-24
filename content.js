@@ -9,13 +9,10 @@ const projects = [
       de: "Ich habe ein Team von sechs Studenten geleitet. Wir haben ein Navigationssystem für den Roboter Unitree Go2 entwickelt. Er hat vier Beine und soll auf dem Campus Post von einem Gebäude zum anderen bringen. Der Roboter ist von der Poststelle zum Ziel gelaufen und hat dabei Hindernisse vermieden."
     },
     points: [
-      { en: "Enabled stable linear walking of the quadruped robot by fusing the IMU and GNSS data from its onboard sensor payload.", de: "Ich habe die Daten von den Sensoren IMU und GNSS kombiniert. Dadurch kann der Roboter stabil und gerade laufen." },
-      { en: "Deployed the sensor electronics of the robot by completing the wiring between the sensors, the controllers and the display.", de: "Ich habe die Elektronik für den Roboter aufgebaut und die Kabel zwischen Sensoren, Controllern und Display angeschlossen." },
-      { en: "Planned the walking route by defining the waypoints that guide the robot from an open area to the post building on campus.", de: "Ich habe den Weg für den Roboter geplant. Wegpunkte führen ihn von einer freien Fläche auf dem Campus bis zur Poststelle." },
-      { en: "Developed the obstacle avoidance with ultrasonic sensors, so that the robot stops, checks both sides and walks around objects.", de: "Ich habe die Erkennung von Hindernissen mit Ultraschall entwickelt. Der Roboter stoppt, prüft beide Seiten und geht vorbei." },
-      { en: "Extended the obstacle detection to longer distances by using a LiDAR sensor in addition to the short-range ultrasonic sensors.", de: "Ich habe auch einen LiDAR-Sensor benutzt. Er erkennt Hindernisse, die weiter weg sind als bei den Ultraschallsensoren." },
-      { en: "Optimised the robot's performance by using AI coding agents to analyse its behaviour during the detection of obstacles.", de: "Ich habe mit KI-Programmen für das Programmieren analysiert, wie der Roboter auf Hindernisse reagiert, und ihn so verbessert." },
-      { en: "Made the outdoor navigation tests traceable by documenting the test procedures and results in reports written in Microsoft Word.", de: "Ich habe die Tests im Freien dokumentiert. Den Ablauf und die Ergebnisse kann man in Testberichten in Microsoft Word nachlesen." }
+      { en: "Enabled stable linear walking of the quadruped robot by fusing the IMU and GNSS data from its onboard sensor payload.", de: "Der Roboter läuft jetzt stabil und gerade über den Campus, weil ich die Daten von den Sensoren IMU und GNSS kombiniert habe." },
+      { en: "Extended the obstacle detection from short to long range by combining the ultrasonic sensors with a LiDAR sensor.", de: "Der Roboter erkennt nahe und weite Hindernisse, weil ich Ultraschallsensoren mit einem LiDAR-Sensor kombiniert habe." },
+      { en: "Optimised the robot's performance by using AI coding agents to analyse its behaviour during the detection of obstacles.", de: "Ich habe den Roboter verbessert, indem ich mit KI-Programmen analysiert habe, wie er auf verschiedene Hindernisse reagiert." },
+      { en: "Made the outdoor navigation tests traceable by documenting the test procedures and results in reports written in Microsoft Word.", de: "Man kann die Tests im Freien gut nachvollziehen, weil ich den Ablauf und die Ergebnisse in Berichten dokumentiert habe." }
     ],
     tools: "Unitree Go2, ESP32, Arduino (C++), LiDAR, IMU, GNSS",
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/quadruped-autonomous-navigation"
@@ -24,19 +21,15 @@ const projects = [
     when: { en: "March 2025 to June 2025", de: "März 2025 bis Juni 2025" },
     name: { en: "Virtual reality street crossing", de: "Straße überqueren in Virtual Reality" },
     text: {
-      en: "I led a team of seven students in developing a simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic. Three levels gradually increase the speed and density of the vehicles.",
-      de: "Ich habe ein Team von sieben Studenten geleitet. Wir haben einen Simulator entwickelt. Man trägt eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen. Es gibt drei Level, und jedes Level ist schwieriger."
+      en: "A simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic.",
+      de: "In diesem Simulator trägt man eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen."
     },
     points: [
-      { en: "Set up the development environment in Unity, so that the simulator runs on the Meta Quest 3 headset with the Meta XR SDK.", de: "Ich habe die Entwicklungsumgebung in Unity eingerichtet. So funktioniert der Simulator auf der VR-Brille Meta Quest 3." },
-      { en: "Configured the 3D camera so that the view follows the movements of the user and adapts to the individual body height.", de: "Ich habe die 3D-Kamera eingestellt. Sie folgt den Bewegungen der Person und passt sich automatisch an die Körpergröße an." },
-      { en: "Integrated the 3D models of the university building and its surroundings to recreate the real road in front of the campus.", de: "Ich habe die 3D-Modelle von der Hochschule und der Umgebung eingebaut. So sieht die Straße fast wie in der Realität aus." },
-      { en: "Designed the score system, in which coins guide users along a safe path across the road and count towards their score.", de: "Ich habe das Punktesystem entwickelt. Münzen zeigen den sicheren Weg über die Straße, und man bekommt für sie Punkte." },
-      { en: "Created the story and cutscenes that introduce each level and explain the task to the users before they cross the road.", de: "Ich habe die Geschichte und die kurzen Szenen vor jedem Level gemacht. Sie erklären den Personen, was sie tun sollen." },
-      { en: "Worked with the team on body tracking, traffic and virtual pedestrians to make the street scene feel more realistic for users.", de: "Mit dem Team habe ich an Körper-Tracking, Verkehr und virtuellen Fußgängern gearbeitet. So wirkt die Straße realistischer." }
+      { en: "Achieved the best possible grade of 1.0 by leading a team of seven students to a working simulator for the Meta Quest 3.", de: "Wir haben die beste Note 1,0 bekommen. Ich habe das Team mit sieben Studenten bis zum fertigen Simulator geleitet." },
+      { en: "Guided users through three levels of increasing difficulty by designing a score system with coins and short story scenes.", de: "Die Personen finden sicher durch drei Level, weil ich ein Punktesystem mit Münzen und kurze Szenen entwickelt habe." },
+      { en: "Created a realistic street scene by integrating 3D models of the campus and adapting the camera to each user's movements.", de: "Die Straße wirkt realistisch, weil ich 3D-Modelle vom Campus eingebaut und die Kamera an die Bewegungen angepasst habe." }
     ],
     tools: "Unity, Meta Quest 3, Meta XR SDK",
-    grade: { en: "Grade: 1.0 (the best possible grade in Germany)", de: "Note: 1,0" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/vr-street-crossing"
   },
   {
@@ -47,9 +40,8 @@ const projects = [
       de: "Manche Kunststoffteile haben innen Kanten. Man kann sie nur schwer von einem normalen Kern nehmen. Wir haben im Team an einem Faltkern gearbeitet. Er wird nach dem Spritzgießen kleiner, und man kann das Teil leicht herausnehmen."
     },
     points: [
-      { en: "Presented the core as a 3D CAD assembly with a core pin, four side segments, four sliding guides and a base plate.", de: "Wir haben den Kern als 3D-CAD-Modell gezeigt. Er hat einen Kernstift, vier Seitenteile, vier Führungen und eine Grundplatte." },
-      { en: "Defined how far the core must collapse, so that the finished part can be released from the mould without being damaged.", de: "Wir haben festgelegt, wie viel kleiner der Kern werden muss. Nur dann kann man das fertige Teil ohne Schaden herausnehmen." },
-      { en: "Explained the mechanism in an animated video that shows how the core folds inwards and then releases the finished part.", de: "Wir haben die Bewegung in einem Video mit Animationen erklärt. Man sieht, wie der Kern kleiner wird und das Teil freigibt." }
+      { en: "Planned a 20 percent collapse of the core by arranging four side segments and four sliding guides around a central core pin.", de: "Der Kern soll 20 Prozent kleiner werden. Dafür haben wir vier Seitenteile und vier Führungen um einen Kernstift geplant." },
+      { en: "Made the mechanism easy to understand by explaining every movement of the core in an animated video with 3D CAD models.", de: "Man versteht den Mechanismus leicht, weil wir jede Bewegung in einem Video mit 3D-CAD-Modellen erklärt haben." }
     ],
     grade: { en: "Grade: 2.0", de: "Note: 2,0" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/collapsible-core-injection-molding"
@@ -62,9 +54,8 @@ const projects = [
       de: "MEMS-Mikrofone sind sehr kleine Mikrofone. Man findet sie zum Beispiel in Handys und Kopfhörern. Wir haben in einem Team von sechs Studenten zwei Arten verglichen: kapazitive und piezoelektrische Mikrofone."
     },
     points: [
-      { en: "Compared capacitive and piezoelectric microphones in terms of their sensitivity, noise, robustness and power consumption.", de: "Wir haben die zwei Arten von Mikrofonen verglichen: Empfindlichkeit, Rauschen, Robustheit und auch den Stromverbrauch." },
-      { en: "Reviewed current research on new materials, such as graphene and silicon carbide, that could improve future microphones.", de: "Wir haben aktuelle Forschung zu neuen Materialien gelesen, zum Beispiel zu Graphen und Siliziumkarbid für bessere Mikrofone." },
-      { en: "Modelled the bending of a microscopic cantilever beam under sound pressure in MATLAB to visualise how such sensors move.", de: "Mit MATLAB haben wir berechnet, wie sich ein sehr kleiner Balken durch Schall bewegt. So kann man die Bewegung gut sehen." }
+      { en: "Identified the strengths and limits of both microphone types by comparing sensitivity, noise, robustness and power consumption.", de: "Wir haben die Vorteile und Nachteile gefunden, indem wir Empfindlichkeit, Rauschen und Stromverbrauch verglichen haben." },
+      { en: "Visualised how a microscopic cantilever beam bends under sound pressure by building a simple simulation model in MATLAB.", de: "Wir haben gezeigt, wie sich ein sehr kleiner Balken durch Schall bewegt, indem wir ein Modell in MATLAB erstellt haben." }
     ],
     tools: "MATLAB",
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/mems-microphone"
