@@ -31,7 +31,6 @@ section[hidden]{display:none}
 #experience h3{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:700;line-height:1.1;letter-spacing:-.015em;margin-top:8px}
 #experience article+article{margin-top:64px}
 #experience .place{margin-top:8px;font-weight:600}
-.work-photo{display:block;width:200px;height:auto;border-radius:4px;margin-top:18px}
 .points{display:block;list-style:disc;padding-left:20px;margin-top:16px;max-width:35em}.points li{padding:4px 0;border:0;line-height:1.55}.points li::marker{color:var(--accent)}
 .repo,.grade{font-weight:600}
 .projects{display:grid;gap:64px}
@@ -59,7 +58,6 @@ ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,
  section article:has(>.date)>*{grid-column:2}
  section article:has(>.date)>.date{grid-column:1;grid-row:1;margin:0;font-size:1rem}
  section article:has(>.date)>h3,section article:has(>.date)>div{grid-row:1;margin-top:0}
- section article:has(>.date)>.work-photo{grid-column:1;grid-row:2/span 3;width:200px;margin-top:14px;align-self:start}
  section article:has(>.date):first-of-type{padding-top:36px}
  #experience article>p:not(.date),.projects article>p:not(.date){justify-self:start}
 }
