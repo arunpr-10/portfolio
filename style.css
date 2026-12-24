@@ -41,12 +41,12 @@ section[hidden]{display:none}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.tags li{border:1px solid var(--line);border-radius:4px;padding:6px 14px}
 .edu{display:grid;gap:48px}.edu article{display:grid;gap:4px}
 ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 40px}li{padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}
-.contact{display:grid;gap:8px;justify-items:start;font-size:1.2rem;overflow-wrap:anywhere}
+.contact{display:grid;grid-template-columns:max-content 1fr;gap:10px 20px;margin:0;font-size:1.125rem}.contact dt{color:var(--soft)}.contact dd{margin:0;overflow-wrap:anywhere}
 @media(max-width:800px){
  body{padding:0 22px;font-size:17px}.bar{padding:14px 0}nav{flex-wrap:wrap;gap:4px 20px}
  .hero{grid-template-columns:1fr;gap:32px;padding:32px 0 48px}.hero img{width:170px;order:-1}
  section,.edu article{grid-template-columns:minmax(0,1fr)}section{padding:36px 0}
- .contact{font-size:1.05rem}
+ .contact{font-size:1rem;column-gap:14px}
 }
 @media print{.bar{display:none}}
 .repo,.grade{font-weight:600}

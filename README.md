@@ -17,7 +17,7 @@ My personal portfolio website in English and German, built with plain HTML, CSS 
 ## Update the content
 
 - `content.js`: study projects, master's subjects, skills and soft skills, each in English and German
-- `index.html`: introduction, work experience, education and contact links
+- `index.html`: contact details, education and work experience
 - `photo.jpg`: portrait
 
 Add `?lang=de` or `?lang=en` to the site address to link straight to one language.
