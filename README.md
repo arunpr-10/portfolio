@@ -4,6 +4,15 @@ My personal portfolio website in English and German, built with plain HTML, CSS 
 
 *Meine persönliche Portfolio-Website auf Englisch und Deutsch.*
 
+**Website:** https://arunpr-10.github.io/portfolio/
+
+## Projects
+
+- [Autonomous Navigation System for a Quadruped Robot for Package Transportation](projects/quadruped-autonomous-navigation)
+- [Virtual reality street crossing](projects/vr-street-crossing)
+- [Collapsible core for injection moulding](projects/collapsible-core-injection-molding)
+- [Compressor rotor vibration analysis (bachelor's thesis)](projects/compressor-rotor-vibration)
+
 ## Update the content
 
 - `content.js`: projects, master's subjects and skills, each in English and German

@@ -15,7 +15,7 @@ const projects = [
       { en: "Worked with the team on GPS navigation, orientation control and the web interface.", de: "Mit dem Team habe ich an der GPS-Navigation, der Orientierung und der Webseite für die Steuerung gearbeitet." }
     ],
     tools: "Unitree Go2, ESP32, Arduino (C++), GPS, IMU",
-    link: "https://github.com/arunpr-10/quadruped-autonomous-navigation"
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/quadruped-autonomous-navigation"
   },
   {
     when: { en: "Study project, March 2025 to June 2025", de: "Studienprojekt, März 2025 bis Juni 2025" },
@@ -34,7 +34,7 @@ const projects = [
     ],
     tools: "Unity, Meta Quest 3, Meta XR SDK",
     grade: { en: "Grade: 1.0 (the best possible grade in Germany)", de: "Note: 1,0" },
-    link: "https://github.com/arunpr-10/vr-street-crossing"
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/vr-street-crossing"
   },
   {
     when: { en: "Study project, March 2025 to June 2025", de: "Studienprojekt, März 2025 bis Juni 2025" },
@@ -49,7 +49,7 @@ const projects = [
       { en: "Explained the movement of the core and the ejection of the part in an animated video.", de: "In einem Video mit Animationen haben wir die Bewegung erklärt." }
     ],
     grade: { en: "Grade: 2.0", de: "Note: 2,0" },
-    link: "https://github.com/arunpr-10/collapsible-core-injection-molding"
+    link: "https://github.com/arunpr-10/portfolio/tree/main/projects/collapsible-core-injection-molding"
   },
 ];
 const coursework = [
