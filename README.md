@@ -2,8 +2,6 @@
 
 **English** | [Deutsch](README.de.md)
 
-**Website:** https://arunpr-10.github.io/portfolio/
-
 ## Projects
 
 - [Autonomous Navigation System for a Quadruped Robot for Package Transportation](projects/1-quadruped-robot)
@@ -11,18 +9,6 @@
 - [Collapsible Core for Injection Molding](projects/3-collapsible-core)
 - [Micro-Electro-Mechanical System (MEMS) Microphone](projects/4-mems-microphones)
 - [Compressor rotor vibration analysis (bachelor's thesis)](projects/5-compressor-rotor)
-
-## Update the content
-
-- `content.js`: study projects, master's subjects, skills and soft skills, each in English and German
-- `index.html`: contact details, education and work experience
-- `photo.jpg`: portrait
-
-Add `?lang=de` or `?lang=en` to the site address to link straight to one language.
-
-## Publish with GitHub Pages
-
-In the repository, open **Settings > Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
 
 ## Credits
 

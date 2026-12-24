@@ -2,8 +2,6 @@
 
 [English](README.md) | **Deutsch**
 
-**Website:** https://arunpr-10.github.io/portfolio/?lang=de
-
 ## Projekte
 
 - [Autonomes Navigationssystem für einen vierbeinigen Roboter zum Transport von Paketen](projects/1-quadruped-robot/README.de.md)
@@ -11,18 +9,6 @@
 - [Faltkern für das Spritzgießen](projects/3-collapsible-core/README.de.md)
 - [Mikrofon als mikroelektromechanisches System (MEMS)](projects/4-mems-microphones/README.de.md)
 - [Schwingungsanalyse von einem Verdichterrotor (Bachelorarbeit)](projects/5-compressor-rotor/README.de.md)
-
-## Inhalte ändern
-
-- `content.js`: Studienprojekte, Fächer im Master, Kenntnisse und persönliche Stärken, immer auf Englisch und Deutsch
-- `index.html`: Einleitung, Berufserfahrung, Studium und Kontakt
-- `photo.jpg`: Foto
-
-Mit `?lang=de` oder `?lang=en` am Ende der Adresse öffnet sich die Website direkt in einer Sprache.
-
-## Mit GitHub Pages veröffentlichen
-
-Im Repository **Settings > Pages** öffnen, **Deploy from a branch** wählen und dann `main` und `/ (root)` einstellen.
 
 ## Hinweis zur Schrift
 
