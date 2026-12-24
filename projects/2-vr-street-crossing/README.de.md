@@ -1,4 +1,4 @@
-# Aus der Sicht von Fußgängern: Perspektive von Fußgängern: Straße überqueren in Virtual Reality
+# Aus der Sicht von Fußgängern: Straße überqueren in Virtual Reality
 
 [English](README.md) | **Deutsch**
 
