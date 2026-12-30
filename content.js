@@ -29,8 +29,8 @@ const projects = [
     name: { en: "Collapsible Core for Injection Molding", de: "Faltkern für das Spritzgießen" },
     meta: { en: "March 2025 to July 2025 · Team project · Grade 2.0", de: "März 2025 bis Juli 2025 · Teamprojekt · Note 2,0" },
     text: {
-      en: "A square mold core that folds inwards, so that plastic parts with internal locking edges can be ejected without damage. Designed it in SolidWorks, simulated its movement and 3D printed a prototype on an FDM machine.",
-      de: "Dieser Kern wird nach dem Spritzgießen kleiner. So kann man Kunststoffteile mit inneren Kanten leicht herausnehmen. In SolidWorks konstruiert, die Bewegung simuliert und einen Prototyp mit FDM-3D-Druck hergestellt."
+      en: "A square mold core that folds inwards, so that plastic parts with internal locking edges can be ejected without damage. This allows faster production and a good surface finish. Designed it in SolidWorks, simulated its movement and 3D printed a prototype on an FDM machine.",
+      de: "Dieser Kern wird nach dem Spritzgießen kleiner. So kann man Kunststoffteile mit inneren Kanten ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. In SolidWorks konstruiert, die Bewegung simuliert und einen Prototyp mit FDM-3D-Druck hergestellt."
     },
     tools: { en: "SolidWorks, engineering drawing, FDM 3D printing", de: "SolidWorks, technische Zeichnungen, FDM-3D-Druck" },
     image: "projects/3-collapsible-core/images/assembly.png",
