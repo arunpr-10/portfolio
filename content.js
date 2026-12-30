@@ -17,8 +17,8 @@ const projects = [
     name: { en: "Pedestrian Perspective: Immersive Street Crossing in Virtual Reality", de: "Aus der Sicht von Fußgängern: Straße überqueren in Virtual Reality" },
     meta: { en: "March 2025 to July 2025 · Team lead, team of seven · Grade 1.0", de: "März 2025 bis Juli 2025 · Teamleitung, sieben Studenten · Note 1,0" },
     text: {
-      en: "A simulator in which users cross a busy road on a virtual version of our campus. With three levels, a coin score system and short story scenes, it is a safe way to study how pedestrians judge traffic.",
-      de: "In diesem Simulator geht man über eine Straße mit viel Verkehr vor unserem Campus. Es gibt drei Level, ein Punktesystem mit Münzen und kurze Szenen. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen."
+      en: "A simulator in which users cross a busy road on a virtual version of our campus. With three levels and instructions before every level, it offers a safer way to study how pedestrians judge traffic.",
+      de: "In diesem Simulator geht man über eine Straße mit viel Verkehr vor unserem Campus. Es gibt drei Level und vor jedem Level eine Anleitung. So kann man sicherer untersuchen, wie Fußgänger den Verkehr einschätzen."
     },
     tools: "Unity, Meta Quest 3, Meta XR SDK",
     image: "projects/2-vr-street-crossing/images/user-view.jpg",
