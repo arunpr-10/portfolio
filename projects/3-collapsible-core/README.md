@@ -10,7 +10,7 @@ A core shapes the inside of a plastic part during injection molding. If the part
 
 As a team, we designed a square collapsible core with eight moving segments and built a prototype. The DME S-Core served as the reference.
 
-**Tools:** SolidWorks, Lua, engineering drawing, FDM 3D printing
+**Tools:** SolidWorks, IceSL, Lua, engineering drawing, FDM 3D printing
 
 ![Assembled collapsible core](images/core-assembly-cad.png)
 
@@ -42,7 +42,7 @@ We printed the prototype on an FDM machine. To check how the core works, we simu
 
 ## Code
 
-The parts are also described in Lua scripts for the CAD program IceSL. All dimensions come from parameters, so the size of the core can be changed with sliders.
+The parts are modelled with Lua scripts in the CAD program IceSL. All dimensions come from parameters, so the size of the core can be changed with sliders.
 
 | File | Contents |
 |---|---|

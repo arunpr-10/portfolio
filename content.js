@@ -29,10 +29,10 @@ const projects = [
     name: { en: "Collapsible Core for Injection Molding", de: "Faltkern für das Spritzgießen" },
     meta: { en: "March 2025 to July 2025 · Team project · Grade 2.0", de: "März 2025 bis Juli 2025 · Teamprojekt · Note 2,0" },
     text: {
-      en: "A collapsible core for molding plastic parts with undercuts (internal locking edges). After molding, the core folds inwards and the part is ejected without damage, which allows faster production and a good surface finish. The core movement was validated in SolidWorks, and a prototype was 3D printed on an FDM machine.",
-      de: "Ein Faltkern für Kunststoffteile mit Hinterschneidungen (Kanten auf der Innenseite). Nach dem Spritzgießen klappt der Kern nach innen und man kann das Teil ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. Die Bewegung wurde in SolidWorks geprüft und ein Prototyp mit FDM-3D-Druck hergestellt."
+      en: "A collapsible core for molding plastic parts with undercuts (internal locking edges). After molding, the core folds inwards and the part is ejected without damage, which allows faster production and a good surface finish. The core was modelled in IceSL with Lua, its movement was validated in SolidWorks, and a prototype was 3D printed on an FDM machine.",
+      de: "Ein Faltkern für Kunststoffteile mit Hinterschneidungen (Kanten auf der Innenseite). Nach dem Spritzgießen klappt der Kern nach innen und man kann das Teil ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. Der Kern wurde in IceSL mit Lua modelliert und die Bewegung in SolidWorks geprüft. Danach wurde ein Prototyp mit FDM-3D-Druck hergestellt."
     },
-    tools: { en: "SolidWorks, Lua, engineering drawing, FDM 3D printing", de: "SolidWorks, Lua, technische Zeichnungen, FDM-3D-Druck" },
+    tools: { en: "SolidWorks, IceSL, Lua, engineering drawing, FDM 3D printing", de: "SolidWorks, IceSL, Lua, technische Zeichnungen, FDM-3D-Druck" },
     video: "projects/3-collapsible-core/images/core-ejection.mp4",
     image: "projects/3-collapsible-core/images/core-ejection.png",
     alt: { en: "Animation: the pin moves down, the core folds inwards and the pink cap comes off", de: "Animation: Der Stift geht nach unten, der Kern klappt nach innen und die rosa Kappe löst sich" },
@@ -74,6 +74,7 @@ const skills = [
     items: [
       { en: "CATIA V5", de: "CATIA V5" },
       { en: "SolidWorks", de: "SolidWorks" },
+      { en: "IceSL (Lua)", de: "IceSL (Lua)" },
       { en: "Technical drawings with GD&T", de: "Technische Zeichnungen mit GD&T" },
       { en: "FDM 3D printing", de: "FDM-3D-Druck" },
       { en: "ANSYS Mechanical", de: "ANSYS Mechanical" },

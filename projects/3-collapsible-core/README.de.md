@@ -10,7 +10,7 @@ Beim Spritzgießen formt ein Kern die Innenseite von einem Kunststoffteil. Manch
 
 Wir haben im Team einen quadratischen Faltkern mit acht beweglichen Teilen konstruiert und einen Prototyp hergestellt. Unser Vorbild war der DME S-Core.
 
-**Programme und Verfahren:** SolidWorks, Lua, technische Zeichnungen, FDM-3D-Druck
+**Programme und Verfahren:** SolidWorks, IceSL, Lua, technische Zeichnungen, FDM-3D-Druck
 
 ![Der fertige Faltkern](images/core-assembly-cad.png)
 
@@ -42,7 +42,7 @@ Wir haben den Prototyp mit einem FDM-3D-Drucker gedruckt. Danach haben wir in So
 
 ## Code
 
-Die Bauteile gibt es auch als Lua-Skripte für das CAD-Programm IceSL. Alle Maße sind Parameter. Man kann die Größe vom Kern mit Reglern ändern.
+Die Bauteile sind mit Lua-Skripten im CAD-Programm IceSL modelliert. Alle Maße sind Parameter. Man kann die Größe vom Kern mit Reglern ändern.
 
 | Datei | Inhalt |
 |---|---|
