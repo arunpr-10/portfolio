@@ -26,7 +26,7 @@ I led a team of six students in developing a navigation system that guides a fou
 |---|---|
 | ![Sensors and controllers on a breadboard](images/sensor-kit.png) | ![Wiring diagram of the sensor kit](images/wiring-diagram.png) |
 
-The kit also includes a LiDAR sensor for detecting obstacles at longer distances and a camera module. The two programs below cover navigation with GPS, orientation and ultrasonic data; the LiDAR part is not included.
+The kit also includes a LiDAR sensor for detecting obstacles at longer distances and a camera module. The two programs below cover navigation with GPS, orientation and ultrasonic data.
 
 ## Code
 

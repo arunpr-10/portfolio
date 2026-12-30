@@ -26,7 +26,7 @@ Ich habe ein Team von sechs Studenten geleitet. Wir haben ein Navigationssystem 
 |---|---|
 | ![Sensoren und Controller auf einer Steckplatine](images/sensor-kit.png) | ![Schaltplan der Sensoren](images/wiring-diagram.png) |
 
-Es gibt auch einen LiDAR-Sensor und ein Kameramodul. Der LiDAR-Sensor erkennt Hindernisse, die weiter weg sind. Die zwei Programme unten benutzen GPS, Orientierung und Ultraschall. Der Teil für den LiDAR-Sensor ist nicht dabei.
+Es gibt auch einen LiDAR-Sensor und ein Kameramodul. Der LiDAR-Sensor erkennt Hindernisse, die weiter weg sind. Die zwei Programme unten benutzen GPS, Orientierung und Ultraschall.
 
 ## Code
 
