@@ -29,8 +29,8 @@ const projects = [
     name: { en: "Collapsible Core for Injection Molding", de: "Faltkern für das Spritzgießen" },
     meta: { en: "March 2025 to July 2025 · Team project · Grade 2.0", de: "März 2025 bis Juli 2025 · Teamprojekt · Note 2,0" },
     text: {
-      en: "A square mold core that folds inwards, so that plastic parts with internal locking edges can be ejected without damage. This allows faster production and a good surface finish. Designed it in SolidWorks, simulated its movement and 3D printed a prototype on an FDM machine.",
-      de: "Dieser Kern wird nach dem Spritzgießen kleiner. So kann man Kunststoffteile mit inneren Kanten ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. In SolidWorks konstruiert, die Bewegung simuliert und einen Prototyp mit FDM-3D-Druck hergestellt."
+      en: "A square mold core that folds inwards, so that plastic parts with internal locking edges can be ejected without damage. This allows faster production and a good surface finish. The core was designed and simulated in SolidWorks, and a prototype was 3D printed on an FDM machine.",
+      de: "Ein quadratischer Kern, der nach dem Spritzgießen nach innen klappt. So kann man Kunststoffteile mit inneren Kanten ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. Der Kern wurde in SolidWorks konstruiert und simuliert. Ein Prototyp wurde mit FDM-3D-Druck hergestellt."
     },
     tools: { en: "SolidWorks, engineering drawing, FDM 3D printing", de: "SolidWorks, technische Zeichnungen, FDM-3D-Druck" },
     image: "projects/3-collapsible-core/images/assembly.png",
@@ -41,8 +41,8 @@ const projects = [
     name: { en: "Micro-Electro-Mechanical System (MEMS) Microphone", de: "Mikrofon als mikroelektromechanisches System (MEMS)" },
     meta: { en: "October 2024 to January 2025 · Team of six", de: "Oktober 2024 bis Januar 2025 · Team mit sechs Studenten" },
     text: {
-      en: "A comparison of capacitive and piezoelectric microphones, the tiny sound sensors in phones and hearing aids, by sensitivity, noise, robustness and power consumption. Modelled in MATLAB how a tiny cantilever beam bends under sound pressure.",
-      de: "Ein Vergleich von kapazitiven und piezoelektrischen Mikrofonen, zum Beispiel für Handys und Kopfhörer. Verglichen wurden Empfindlichkeit, Rauschen und Stromverbrauch. In MATLAB modelliert, wie sich ein kleiner Balken durch Schall bewegt."
+      en: "A comparison of the two main types of MEMS microphones, the tiny sound sensors in phones and hearing aids. It makes it easier to choose the right type for each device: capacitive for sensitive, low-noise recording, piezoelectric for robust, battery-powered products. A MATLAB model shows how a tiny cantilever beam bends under sound pressure.",
+      de: "Ein Vergleich der zwei wichtigsten Arten von MEMS-Mikrofonen, zum Beispiel für Handys und Hörgeräte. So kann man für jedes Gerät leichter das passende Mikrofon wählen: kapazitiv für wenig Rauschen, piezoelektrisch für robuste Geräte mit Batterie. Ein Modell in MATLAB zeigt, wie sich ein kleiner Balken durch Schall biegt."
     },
     tools: "MATLAB",
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/4-mems-microphones"
