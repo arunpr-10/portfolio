@@ -17,3 +17,7 @@ MEMS-Mikrofone sind sehr kleine Mikrofone auf einem Chip. Man findet sie in Hand
 ## Simulation
 
 Mit MATLAB haben wir ein Modell erstellt. Es zeigt, wie sich ein sehr kleiner Balken durch Schall bewegt.
+
+Die Animation zeigt die berechnete Bewegung von einem Balken aus Silizium bei einem Ton mit 1 kHz und 160 dB. Der Balken ist 100 µm lang und 1 µm dick.
+
+![Animation: Ein kleiner Balken bewegt sich durch eine Schallwelle](images/beam-bending.gif)

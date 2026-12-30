@@ -2,7 +2,7 @@
 function setLang(l) {
   document.documentElement.lang = l;
   document.querySelectorAll("[data-set]").forEach(b => b.setAttribute("aria-pressed", b.dataset.set === l));
-  document.querySelectorAll("img[data-en]").forEach(i => { i.alt = i.dataset[l]; });
+  document.querySelectorAll(":is(img, video)[data-en]").forEach(i => { i.tagName === "IMG" ? i.alt = i.dataset[l] : i.setAttribute("aria-label", i.dataset[l]); });
 }
 const wanted = new URLSearchParams(location.search).get("lang");
 let saved = null;
@@ -34,7 +34,11 @@ fill("projects", projects, p => {
     Object.assign(el("a", text), { className: "button", href, lang })));
   const row = el("article", info);
   if (p.image) {
-    const pic = Object.assign(el("img"), { src: p.image, loading: "lazy" });
+    // A project with a video shows it as a silent loop; visitors who prefer less motion start it themselves
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const pic = p.video
+      ? Object.assign(el("video"), { src: p.video, poster: p.image, muted: true, loop: true, playsInline: true, controls: true, autoplay: !calm })
+      : Object.assign(el("img"), { src: p.image, loading: "lazy" });
     pic.dataset.en = p.alt.en; pic.dataset.de = p.alt.de;
     row.prepend(pic);
   }

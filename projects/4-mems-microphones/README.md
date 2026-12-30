@@ -17,3 +17,7 @@ MEMS microphones are tiny sound sensors made on silicon chips. They are used in 
 ## Simulation
 
 We used MATLAB to model how a tiny cantilever beam bends under sound pressure.
+
+The animation shows the calculated bending of a silicon beam, 100 µm long and 1 µm thick, for a 1 kHz tone at 160 dB.
+
+![Animation of a cantilever beam bending during one sound wave](images/beam-bending.gif)

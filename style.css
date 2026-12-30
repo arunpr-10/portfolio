@@ -34,8 +34,8 @@ section[hidden]{display:none}
 #projects:not([hidden]){display:block}
 .projects article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 64px;align-items:center;padding:44px 0}
 .projects article+article{border-top:1px solid var(--line)}.projects article:last-child{padding-bottom:0}
-.projects article:nth-child(even) img{order:1}.projects article>:only-child{grid-column:1/-1;max-width:44em}
-.projects img{display:block;justify-self:center;max-width:100%;max-height:370px;height:auto;border-radius:6px}
+.projects article:nth-child(even) :is(img,video){order:1}.projects article>:only-child{grid-column:1/-1;max-width:44em}
+.projects :is(img,video){display:block;justify-self:center;max-width:100%;max-height:370px;height:auto;border-radius:6px}
 .projects h3{font-size:1.5rem;font-weight:700;line-height:1.25}.projects p{margin-top:14px;text-wrap:pretty}.projects .meta{margin-top:8px;font-size:1rem;color:var(--soft)}
 .button{display:inline-block;margin-top:20px;padding:9px 22px;border:1px solid var(--ink);border-radius:99px;font-weight:600;text-decoration:none}.button:hover{background:var(--ink);color:#fff}
 #experience .sum{color:var(--soft);text-wrap:pretty;margin-top:8px}
@@ -53,7 +53,7 @@ ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,
  .hero{grid-template-columns:1fr;gap:32px;padding:32px 0 48px}.hero img{width:170px;order:-1}
  section,.edu article{grid-template-columns:minmax(0,1fr)}section{padding:36px 0}
  .contact{font-size:1rem;column-gap:14px}
- .projects article{grid-template-columns:minmax(0,1fr);padding:32px 0}.projects article:nth-child(even) img{order:0}.projects img{justify-self:start;max-height:300px}
+ .projects article{grid-template-columns:minmax(0,1fr);padding:32px 0}.projects article:nth-child(even) :is(img,video){order:0}.projects :is(img,video){justify-self:start;max-height:300px}
 }
 @media print{.bar{display:none}}
 .repo{font-weight:600}
