@@ -69,6 +69,25 @@ const coursework = [
   { en: "Functional Safety: Principles and Design", de: "Funktionale Sicherheit: Grundlagen und Design" },
   { en: "Machine Learning for Engineers I", de: "Maschinelles Lernen für Ingenieure I" },
 ];
+
+// Bachelor's subjects that fit the master's degree
+const bachelorSubjects = [
+  { en: "Mechatronics", de: "Mechatronik" },
+  { en: "Automation and Robotics", de: "Automatisierung und Robotik" },
+  { en: "Control Engineering", de: "Regelungstechnik" },
+  { en: "Electric Vehicles", de: "Elektrofahrzeuge" },
+  { en: "Finite Element Methods", de: "Finite-Elemente-Methoden" },
+  { en: "Computer Aided Modelling and Analysis Lab", de: "Labor für computergestützte Modellierung und Analyse" },
+  { en: "Computer Aided Design and Manufacturing", de: "Computergestützte Konstruktion und Fertigung (CAD/CAM)" },
+  { en: "Computer Integrated Manufacturing Lab", de: "Labor für computerintegrierte Fertigung" },
+  { en: "Design of Machine Elements I and II", de: "Maschinenelemente I und II" },
+  { en: "Kinematics of Machines", de: "Kinematik von Maschinen" },
+  { en: "Dynamics of Machines", de: "Maschinendynamik" },
+  { en: "Mechanics of Materials", de: "Festigkeitslehre" },
+  { en: "Mechanical Measurements and Metrology", de: "Mechanische Messtechnik" },
+  { en: "Basic Electronics", de: "Grundlagen der Elektronik" },
+  { en: "C Programming for Problem Solving", de: "Programmieren in C" }
+];
 const skills = [
   {
     group: { en: "Design and simulation", de: "Konstruktion und Simulation" },
