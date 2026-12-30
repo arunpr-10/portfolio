@@ -10,7 +10,7 @@ Beim Spritzgießen formt ein Kern die Innenseite von einem Kunststoffteil. Manch
 
 Wir haben im Team einen quadratischen Faltkern mit acht beweglichen Teilen konstruiert und einen Prototyp hergestellt. Unser Vorbild war der DME S-Core.
 
-**Programme und Verfahren:** SolidWorks, technische Zeichnungen, FDM-3D-Druck
+**Programme und Verfahren:** SolidWorks, Lua, technische Zeichnungen, FDM-3D-Druck
 
 ![Der fertige Faltkern](images/core-assembly-cad.png)
 

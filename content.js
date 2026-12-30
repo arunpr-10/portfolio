@@ -32,7 +32,7 @@ const projects = [
       en: "A collapsible core for molding plastic parts with undercuts (internal locking edges). After molding, the core folds inwards and the part is ejected without damage, which allows faster production and a good surface finish. The core movement was validated in SolidWorks, and a prototype was 3D printed on an FDM machine.",
       de: "Ein Faltkern für Kunststoffteile mit Hinterschneidungen (Kanten auf der Innenseite). Nach dem Spritzgießen klappt der Kern nach innen und man kann das Teil ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. Die Bewegung wurde in SolidWorks geprüft und ein Prototyp mit FDM-3D-Druck hergestellt."
     },
-    tools: { en: "SolidWorks, engineering drawing, FDM 3D printing", de: "SolidWorks, technische Zeichnungen, FDM-3D-Druck" },
+    tools: { en: "SolidWorks, Lua, engineering drawing, FDM 3D printing", de: "SolidWorks, Lua, technische Zeichnungen, FDM-3D-Druck" },
     video: "projects/3-collapsible-core/images/core-ejection.mp4",
     image: "projects/3-collapsible-core/images/core-ejection.png",
     alt: { en: "Animation: the pin moves down, the core folds inwards and the pink cap comes off", de: "Animation: Der Stift geht nach unten, der Kern klappt nach innen und die rosa Kappe löst sich" },

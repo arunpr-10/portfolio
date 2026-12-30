@@ -10,7 +10,7 @@ A core shapes the inside of a plastic part during injection molding. If the part
 
 As a team, we designed a square collapsible core with eight moving segments and built a prototype. The DME S-Core served as the reference.
 
-**Tools:** SolidWorks, engineering drawing, FDM 3D printing
+**Tools:** SolidWorks, Lua, engineering drawing, FDM 3D printing
 
 ![Assembled collapsible core](images/core-assembly-cad.png)
 
