@@ -18,6 +18,6 @@ MEMS-Mikrofone sind sehr kleine Mikrofone auf einem Chip. Man findet sie in Hand
 
 Das Modell wurde in MATLAB erstellt. Es zeigt, wie sich ein sehr kleiner Balken durch Schall bewegt.
 
-Die Animation zeigt, wie sich der Balken (orange) durch den Schall nach oben und unten bewegt. Seine Spitze zeichnet die Schallwelle (blau). Die Bewegung ist größer gezeichnet als in Wirklichkeit.
+Die Animation zeigt die berechnete Bewegung von einem Balken aus Silizium bei einem Ton mit 1 kHz und 160 dB. Der Balken ist 100 µm lang und 1 µm dick. Der Schalldruck bewegt den Balken (orange) nach oben und unten. Seine Spitze zeichnet die Schallwelle (blau) und bewegt sich maximal etwa 2,7 µm. Die Bewegung ist größer gezeichnet als in Wirklichkeit.
 
-![Animation: Ein kleiner Balken bewegt sich und seine Spitze zeichnet die Schallwelle](images/beam-wave.gif)
+![Animation: Ein kleiner Balken bewegt sich und seine Spitze zeichnet die Schallwelle](images/beam-labelled-de.gif)

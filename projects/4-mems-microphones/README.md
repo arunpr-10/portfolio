@@ -18,6 +18,6 @@ MEMS microphones are tiny sound sensors made on silicon chips. They are used in 
 
 The bending of a tiny cantilever beam under sound pressure was modelled in MATLAB.
 
-The animation shows how the beam (orange) moves up and down with the sound. Its tip draws the sound wave (blue). The movement is drawn larger than in reality.
+The animation shows the calculated bending of a silicon beam, 100 µm long and 1 µm thick, for a 1 kHz tone at 160 dB. The sound pressure moves the beam (orange) up and down, and its tip draws the sound wave (blue). The largest deflection of the tip is about 2.7 µm. The movement is drawn larger than in reality.
 
-![Animation: a cantilever beam bends and its tip draws the sound wave](images/beam-wave.gif)
+![Animation: a cantilever beam bends and its tip draws the sound wave](images/beam-labelled-en.gif)
