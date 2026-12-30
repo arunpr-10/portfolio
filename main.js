@@ -2,6 +2,7 @@
 function setLang(l) {
   document.documentElement.lang = l;
   document.querySelectorAll("[data-set]").forEach(b => b.setAttribute("aria-pressed", b.dataset.set === l));
+  document.querySelectorAll("img[data-en]").forEach(i => { i.alt = i.dataset[l]; });
 }
 const wanted = new URLSearchParams(location.search).get("lang");
 let saved = null;
@@ -25,21 +26,21 @@ fill("coursework", coursework, t => el("li", ...both(t)));
 fill("skillgroups", skills, g => el("article", el("h3", ...both(g.group)), Object.assign(el("ul", ...g.items.map(t => el("li", ...both(t)))), { className: "tags" })));
 fill("softskills", softSkills, t => el("li", ...both(t)));
 fill("projects", projects, p => {
-  const card = el("article", el("h3", ...both(p.name)), Object.assign(el("p", ...both(p.text)), { className: "sum" }));
-  if (p.when) card.prepend(Object.assign(el("p", ...both(p.when)), { className: "when date" }));
-  // Everything except the summary stays closed until the visitor opens "Details"
-  const more = el("details", el("summary", "Details"));
-  if (p.points) more.append(Object.assign(el("ul", ...p.points.map(t => el("li", ...both(t)))), { className: "points" }));
-  if (p.tools) more.append(Object.assign(el("p", ...(p.tools.en ? both(p.tools) : [p.tools])), { className: "soft" }));
-  if (p.link) {
-    // The German page of a project folder is README.de.md
-    const german = p.link.replace("/tree/", "/blob/") + "/README.de.md";
-    more.append(el("p", ...[["en", "Link to GitHub repository", p.link], ["de", "Link zum GitHub-Repository", german]].map(([lang, text, href]) =>
-      Object.assign(el("a", text), { className: "repo", href, lang }))));
+  const info = el("div", el("h3", ...both(p.name)), Object.assign(el("p", ...both(p.meta)), { className: "meta" }), el("p", ...both(p.text)));
+  if (p.tools) info.append(Object.assign(el("p", ...(p.tools.en ? both(p.tools) : [p.tools])), { className: "meta" }));
+  // The German page of a project folder is README.de.md
+  const german = p.link.replace("/tree/", "/blob/") + "/README.de.md";
+  info.append(...[["en", "View on GitHub", p.link], ["de", "Auf GitHub ansehen", german]].map(([lang, text, href]) =>
+    Object.assign(el("a", text), { className: "button", href, lang })));
+  const row = el("article", info);
+  if (p.image) {
+    const pic = Object.assign(el("img"), { src: p.image, loading: "lazy" });
+    pic.dataset.en = p.alt.en; pic.dataset.de = p.alt.de;
+    row.prepend(pic);
   }
-  card.append(more);
-  return card;
+  return row;
 });
+setLang(document.documentElement.lang);
 
 // Print with all details open
 addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => { d.open = true; }));

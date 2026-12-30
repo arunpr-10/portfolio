@@ -2,65 +2,53 @@
 // A section stays hidden while its list is empty.
 const projects = [
   {
-    when: { en: "October 2025 to February 2026", de: "Oktober 2025 bis Februar 2026" },
     name: { en: "Autonomous Navigation System for a Quadruped Robot for Package Transportation", de: "Autonomes Navigationssystem für einen vierbeinigen Roboter zum Transport von Paketen" },
+    meta: { en: "October 2025 to February 2026 · Team lead, team of six", de: "Oktober 2025 bis Februar 2026 · Teamleitung, sechs Studenten" },
     text: {
-      en: "Led a team of six students in developing a navigation system for the Unitree Go2 robot, which carries mail across the campus and avoids obstacles.",
-      de: "Ich habe ein Team von sechs Studenten geleitet. Der Roboter Unitree Go2 bringt Post über den Campus und vermeidet Hindernisse."
+      en: "A navigation system that guides the four-legged robot Unitree Go2 across our campus to deliver mail. It fuses IMU and GNSS data for stable, straight walking and uses ultrasonic sensors and LiDAR to detect near and far obstacles.",
+      de: "Ein Navigationssystem für den vierbeinigen Roboter Unitree Go2, der Post über den Campus bringt. Mit IMU und GNSS läuft er stabil und gerade. Mit Ultraschall und LiDAR erkennt er nahe und weite Hindernisse."
     },
-    points: [
-      { en: "Fused IMU and GNSS data for stable, straight walking", de: "IMU- und GNSS-Daten für stabiles, gerades Laufen kombiniert" },
-      { en: "Combined ultrasonic sensors and LiDAR to detect near and far obstacles", de: "Ultraschall und LiDAR für nahe und weite Hindernisse kombiniert" },
-      { en: "Used AI coding agents to analyse and improve obstacle behaviour", de: "Verhalten bei Hindernissen mit KI-Programmen verbessert" },
-      { en: "Documented the outdoor navigation tests and their results", de: "Tests im Freien und Ergebnisse in Berichten dokumentiert" }
-    ],
     tools: "Unitree Go2, ESP32, Arduino (C++), LiDAR, IMU, GNSS",
+    image: "projects/1-quadruped-robot/images/sensor-kit.png",
+    alt: { en: "Sensors and controllers of the navigation system on a breadboard", de: "Sensoren und Controller vom Navigationssystem auf einem Steckbrett" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/1-quadruped-robot"
   },
   {
-    when: { en: "March 2025 to July 2025", de: "März 2025 bis Juli 2025" },
     name: { en: "Pedestrian Perspective: Immersive Street Crossing in Virtual Reality", de: "Aus der Sicht von Fußgängern: Straße überqueren in Virtual Reality" },
+    meta: { en: "March 2025 to July 2025 · Team lead, team of seven · Grade 1.0", de: "März 2025 bis Juli 2025 · Teamleitung, sieben Studenten · Note 1,0" },
     text: {
-      en: "A VR simulator set on a virtual version of our campus, for studying safely how pedestrians judge traffic. Graded 1.0.",
-      de: "Ein VR-Simulator mit unserem Campus. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen. Note 1,0."
+      en: "A simulator in which users cross a busy road on a virtual version of our campus. With three levels, a coin score system and short story scenes, it is a safe way to study how pedestrians judge traffic.",
+      de: "In diesem Simulator geht man über eine Straße mit viel Verkehr vor unserem Campus. Es gibt drei Level, ein Punktesystem mit Münzen und kurze Szenen. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen."
     },
-    points: [
-      { en: "Led a team of seven students to a working Meta Quest 3 simulator", de: "Team mit sieben Studenten bis zum fertigen Simulator geleitet" },
-      { en: "Designed three levels with a coin score system and story scenes", de: "Drei Level mit Münzen als Punktesystem und Szenen entwickelt" },
-      { en: "Integrated 3D campus models and adapted the camera to the user", de: "3D-Modelle vom Campus eingebaut und die Kamera angepasst" }
-    ],
     tools: "Unity, Meta Quest 3, Meta XR SDK",
+    image: "projects/2-vr-street-crossing/images/user-view.jpg",
+    alt: { en: "View through the headset: coins lead across the road to the campus", de: "Blick durch die VR-Brille: Münzen führen über die Straße zum Campus" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/2-vr-street-crossing"
   },
   {
-    when: { en: "March 2025 to July 2025", de: "März 2025 bis Juli 2025" },
     name: { en: "Collapsible Core for Injection Molding", de: "Faltkern für das Spritzgießen" },
+    meta: { en: "March 2025 to July 2025 · Team project · Grade 2.0", de: "März 2025 bis Juli 2025 · Teamprojekt · Note 2,0" },
     text: {
-      en: "A square mold core that folds inwards, so that plastic parts with internal locking edges can be ejected without damage. Team project, graded 2.0.",
-      de: "Ein Kern, der nach dem Spritzgießen kleiner wird. So kann man Kunststoffteile mit inneren Kanten leicht herausnehmen. Teamprojekt, Note 2,0."
+      en: "A square mold core that folds inwards, so that plastic parts with internal locking edges can be ejected without damage. We designed it in SolidWorks, simulated its movement and 3D printed a prototype on an FDM machine.",
+      de: "Dieser Kern wird nach dem Spritzgießen kleiner. So kann man Kunststoffteile mit inneren Kanten leicht herausnehmen. Wir haben ihn in SolidWorks konstruiert, die Bewegung simuliert und einen Prototyp mit FDM-3D-Druck hergestellt."
     },
-    points: [
-      { en: "Designed the core and 3D printed a prototype on an FDM machine", de: "Faltkern konstruiert und Prototyp mit FDM-3D-Drucker gedruckt" },
-      { en: "Validated its function by simulating the movement in SolidWorks", de: "Bewegung in SolidWorks simuliert und die Funktion geprüft" }
-    ],
     tools: { en: "SolidWorks, engineering drawing, FDM 3D printing", de: "SolidWorks, technische Zeichnungen, FDM-3D-Druck" },
+    image: "projects/3-collapsible-core/images/assembly.png",
+    alt: { en: "CAD model of the assembled collapsible core", de: "CAD-Modell vom Faltkern" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/3-collapsible-core"
   },
   {
-    when: { en: "October 2024 to January 2025", de: "Oktober 2024 bis Januar 2025" },
     name: { en: "Micro-Electro-Mechanical System (MEMS) Microphone", de: "Mikrofon als mikroelektromechanisches System (MEMS)" },
+    meta: { en: "October 2024 to January 2025 · Team of six", de: "Oktober 2024 bis Januar 2025 · Team mit sechs Studenten" },
     text: {
-      en: "Comparison of capacitive and piezoelectric MEMS microphones, the tiny sound sensors in phones and hearing aids. Team of six students.",
-      de: "Vergleich von kapazitiven und piezoelektrischen MEMS-Mikrofonen, zum Beispiel für Handys und Kopfhörer. Team mit sechs Studenten."
+      en: "A comparison of capacitive and piezoelectric microphones, the tiny sound sensors in phones and hearing aids, by sensitivity, noise, robustness and power consumption. We also modelled in MATLAB how a tiny cantilever beam bends under sound pressure.",
+      de: "Ein Vergleich von kapazitiven und piezoelektrischen Mikrofonen, zum Beispiel für Handys und Kopfhörer. Wir haben Empfindlichkeit, Rauschen und Stromverbrauch verglichen. In MATLAB haben wir modelliert, wie sich ein kleiner Balken durch Schall bewegt."
     },
-    points: [
-      { en: "Compared sensitivity, noise, robustness and power consumption", de: "Empfindlichkeit, Rauschen und Stromverbrauch verglichen" },
-      { en: "Modelled in MATLAB how a tiny cantilever beam bends under sound", de: "Bewegung von einem kleinen Balken durch Schall in MATLAB modelliert" }
-    ],
     tools: "MATLAB",
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/4-mems-microphones"
   },
 ];
+
 const coursework = [
   { en: "Cyber-Physical Systems", de: "Cyber-physische Systeme" },
   { en: "Advanced Robotics", de: "Robotik für Fortgeschrittene" },
