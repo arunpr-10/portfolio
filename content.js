@@ -33,8 +33,9 @@ const projects = [
       de: "Ein Faltkern für Kunststoffteile mit Hinterschneidungen (Kanten auf der Innenseite). Nach dem Spritzgießen klappt der Kern nach innen und man kann das Teil ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. Die Bewegung wurde in SolidWorks geprüft und ein Prototyp mit FDM-3D-Druck hergestellt."
     },
     tools: { en: "SolidWorks, engineering drawing, FDM 3D printing", de: "SolidWorks, technische Zeichnungen, FDM-3D-Druck" },
-    image: "projects/3-collapsible-core/images/assembly.png",
-    alt: { en: "CAD model of the assembled collapsible core", de: "CAD-Modell vom Faltkern" },
+    video: "projects/3-collapsible-core/images/core-ejection.mp4",
+    image: "projects/3-collapsible-core/images/core-ejection.png",
+    alt: { en: "Animation: the pin moves down, the core folds inwards and the pink cap comes off", de: "Animation: Der Stift geht nach unten, der Kern klappt nach innen und die rosa Kappe löst sich" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/3-collapsible-core"
   },
   {
