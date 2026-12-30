@@ -5,14 +5,14 @@ const projects = [
     when: { en: "October 2025 to February 2026", de: "Oktober 2025 bis Februar 2026" },
     name: { en: "Autonomous Navigation System for a Quadruped Robot for Package Transportation", de: "Autonomes Navigationssystem für einen vierbeinigen Roboter zum Transport von Paketen" },
     text: {
-      en: "I led a team of six students in developing a navigation system that guides a four-legged robot, the Unitree Go2, across our university campus to deliver mail between buildings. With this system, the robot walked from the post building to its destination while avoiding obstacles.",
-      de: "Ich habe ein Team von sechs Studenten geleitet. Wir haben ein Navigationssystem für den Roboter Unitree Go2 entwickelt. Er hat vier Beine und soll auf dem Campus Post von einem Gebäude zum anderen bringen. Der Roboter ist von der Poststelle zum Ziel gelaufen und hat dabei Hindernisse vermieden."
+      en: "Led a team of six students in developing a navigation system for the Unitree Go2 robot, which carries mail across the campus and avoids obstacles.",
+      de: "Ich habe ein Team von sechs Studenten geleitet. Der Roboter Unitree Go2 bringt Post über den Campus und vermeidet Hindernisse."
     },
     points: [
-      { en: "Enabled stable linear walking of the quadruped robot by fusing the IMU and GNSS data from its onboard sensor payload.", de: "Der Roboter läuft jetzt stabil und gerade über den Campus, weil ich die Daten von den Sensoren IMU und GNSS kombiniert habe." },
-      { en: "Extended the obstacle detection from short to long range by combining the ultrasonic sensors with a LiDAR sensor.", de: "Der Roboter erkennt nahe und weite Hindernisse, weil ich Ultraschallsensoren mit einem LiDAR-Sensor kombiniert habe." },
-      { en: "Optimised the robot's performance by using AI coding agents to analyse its behaviour during the detection of obstacles.", de: "Ich habe den Roboter verbessert, indem ich mit KI-Programmen analysiert habe, wie er auf verschiedene Hindernisse reagiert." },
-      { en: "Made the outdoor navigation tests traceable by documenting the test procedures and results in reports written in Microsoft Word.", de: "Man kann die Tests im Freien gut nachvollziehen, weil ich den Ablauf und die Ergebnisse in Berichten dokumentiert habe." }
+      { en: "Fused IMU and GNSS data for stable, straight walking", de: "IMU- und GNSS-Daten für stabiles, gerades Laufen kombiniert" },
+      { en: "Combined ultrasonic sensors and LiDAR to detect near and far obstacles", de: "Ultraschall und LiDAR für nahe und weite Hindernisse kombiniert" },
+      { en: "Used AI coding agents to analyse and improve obstacle behaviour", de: "Verhalten bei Hindernissen mit KI-Programmen verbessert" },
+      { en: "Documented the outdoor navigation tests and their results", de: "Tests im Freien und Ergebnisse in Berichten dokumentiert" }
     ],
     tools: "Unitree Go2, ESP32, Arduino (C++), LiDAR, IMU, GNSS",
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/1-quadruped-robot"
@@ -21,13 +21,13 @@ const projects = [
     when: { en: "March 2025 to July 2025", de: "März 2025 bis Juli 2025" },
     name: { en: "Pedestrian Perspective: Immersive Street Crossing in Virtual Reality", de: "Aus der Sicht von Fußgängern: Straße überqueren in Virtual Reality" },
     text: {
-      en: "A simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic.",
-      de: "In diesem Simulator trägt man eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen."
+      en: "A VR simulator set on a virtual version of our campus, for studying safely how pedestrians judge traffic. Graded 1.0.",
+      de: "Ein VR-Simulator mit unserem Campus. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen. Note 1,0."
     },
     points: [
-      { en: "Achieved the best possible grade of 1.0 by leading a team of seven students to a working simulator for the Meta Quest 3.", de: "Wir haben die beste Note 1,0 bekommen. Ich habe das Team mit sieben Studenten bis zum fertigen Simulator geleitet." },
-      { en: "Guided users through three levels of increasing difficulty by designing a score system with coins and short story scenes.", de: "Die Personen finden sicher durch drei Level, weil ich ein Punktesystem mit Münzen und kurze Szenen entwickelt habe." },
-      { en: "Created a realistic street scene by integrating 3D models of the campus and adapting the camera to each user's movements.", de: "Die Straße wirkt realistisch, weil ich 3D-Modelle vom Campus eingebaut und die Kamera an die Bewegungen angepasst habe." }
+      { en: "Led a team of seven students to a working Meta Quest 3 simulator", de: "Team mit sieben Studenten bis zum fertigen Simulator geleitet" },
+      { en: "Designed three levels with a coin score system and story scenes", de: "Drei Level mit Münzen als Punktesystem und Szenen entwickelt" },
+      { en: "Integrated 3D campus models and adapted the camera to the user", de: "3D-Modelle vom Campus eingebaut und die Kamera angepasst" }
     ],
     tools: "Unity, Meta Quest 3, Meta XR SDK",
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/2-vr-street-crossing"
@@ -36,27 +36,26 @@ const projects = [
     when: { en: "March 2025 to July 2025", de: "März 2025 bis Juli 2025" },
     name: { en: "Collapsible Core for Injection Molding", de: "Faltkern für das Spritzgießen" },
     text: {
-      en: "Plastic parts with internal locking edges are difficult to remove from a rigid mold core. As a team, we worked on a square collapsible core that folds inwards after molding, so that the finished part can be ejected without damage.",
-      de: "Manche Kunststoffteile haben innen Kanten. Man kann sie nur schwer von einem normalen Kern nehmen. Wir haben im Team an einem Faltkern gearbeitet. Er wird nach dem Spritzgießen kleiner, und man kann das Teil leicht herausnehmen."
+      en: "A square mold core that folds inwards, so that plastic parts with internal locking edges can be ejected without damage. Team project, graded 2.0.",
+      de: "Ein Kern, der nach dem Spritzgießen kleiner wird. So kann man Kunststoffteile mit inneren Kanten leicht herausnehmen. Teamprojekt, Note 2,0."
     },
     points: [
-      { en: "Designed and prototyped the collapsible core for injection molding by using 3D printing on an FDM machine.", de: "Wir haben den Faltkern konstruiert und einen Prototyp hergestellt, indem wir ihn mit einem FDM-3D-Drucker gedruckt haben." },
-      { en: "Validated the core functionality by using a multi-component CAD assembly in SolidWorks to simulate the core movement.", de: "Wir haben die Funktion geprüft, indem wir in SolidWorks die Bewegung mit einer Baugruppe aus mehreren Teilen simuliert haben." }
+      { en: "Designed the core and 3D printed a prototype on an FDM machine", de: "Faltkern konstruiert und Prototyp mit FDM-3D-Drucker gedruckt" },
+      { en: "Validated its function by simulating the movement in SolidWorks", de: "Bewegung in SolidWorks simuliert und die Funktion geprüft" }
     ],
     tools: { en: "SolidWorks, engineering drawing, FDM 3D printing", de: "SolidWorks, technische Zeichnungen, FDM-3D-Druck" },
-    grade: { en: "Grade: 2.0", de: "Note: 2,0" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/3-collapsible-core"
   },
   {
     when: { en: "October 2024 to January 2025", de: "Oktober 2024 bis Januar 2025" },
     name: { en: "Micro-Electro-Mechanical System (MEMS) Microphone", de: "Mikrofon als mikroelektromechanisches System (MEMS)" },
     text: {
-      en: "MEMS microphones are tiny sound sensors found in phones, headphones and hearing aids. As a team of six, we compared the two main types, capacitive and piezoelectric, and examined how they can be improved.",
-      de: "MEMS-Mikrofone sind sehr kleine Mikrofone. Man findet sie zum Beispiel in Handys und Kopfhörern. Wir haben in einem Team von sechs Studenten zwei Arten verglichen: kapazitive und piezoelektrische Mikrofone."
+      en: "Comparison of capacitive and piezoelectric MEMS microphones, the tiny sound sensors in phones and hearing aids. Team of six students.",
+      de: "Vergleich von kapazitiven und piezoelektrischen MEMS-Mikrofonen, zum Beispiel für Handys und Kopfhörer. Team mit sechs Studenten."
     },
     points: [
-      { en: "Identified the strengths and limits of both microphone types by comparing sensitivity, noise, robustness and power consumption.", de: "Wir haben die Vorteile und Nachteile gefunden, indem wir Empfindlichkeit, Rauschen und Stromverbrauch verglichen haben." },
-      { en: "Visualised how a microscopic cantilever beam bends under sound pressure by building a simple simulation model in MATLAB.", de: "Wir haben gezeigt, wie sich ein sehr kleiner Balken durch Schall bewegt, indem wir ein Modell in MATLAB erstellt haben." }
+      { en: "Compared sensitivity, noise, robustness and power consumption", de: "Empfindlichkeit, Rauschen und Stromverbrauch verglichen" },
+      { en: "Modelled in MATLAB how a tiny cantilever beam bends under sound", de: "Bewegung von einem kleinen Balken durch Schall in MATLAB modelliert" }
     ],
     tools: "MATLAB",
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/4-mems-microphones"

@@ -25,19 +25,21 @@ fill("coursework", coursework, t => el("li", ...both(t)));
 fill("skillgroups", skills, g => el("article", el("h3", ...both(g.group)), Object.assign(el("ul", ...g.items.map(t => el("li", ...both(t)))), { className: "tags" })));
 fill("softskills", softSkills, t => el("li", ...both(t)));
 fill("projects", projects, p => {
-  const card = el("article", el("h3", ...both(p.name)), el("p", ...both(p.text)));
+  const card = el("article", el("h3", ...both(p.name)), Object.assign(el("p", ...both(p.text)), { className: "sum" }));
   if (p.when) card.prepend(Object.assign(el("p", ...both(p.when)), { className: "when date" }));
-  if (p.points) {
-    card.append(Object.assign(el("ul", ...p.points.map(t => el("li", ...both(t)))), { className: "points" }));
-  }
-  if (p.grade) card.append(Object.assign(el("p", ...both(p.grade)), { className: "grade" }));
-  if (p.tools) card.append(Object.assign(el("p", ...(p.tools.en ? both(p.tools) : [p.tools])), { className: "soft" }));
+  // Everything except the summary stays closed until the visitor opens "Details"
+  const more = el("details", el("summary", "Details"));
+  if (p.points) more.append(Object.assign(el("ul", ...p.points.map(t => el("li", ...both(t)))), { className: "points" }));
+  if (p.tools) more.append(Object.assign(el("p", ...(p.tools.en ? both(p.tools) : [p.tools])), { className: "soft" }));
   if (p.link) {
     // The German page of a project folder is README.de.md
     const german = p.link.replace("/tree/", "/blob/") + "/README.de.md";
-    card.append(el("p", ...[["en", "Link to GitHub repository", p.link], ["de", "Link zum GitHub-Repository", german]].map(([lang, text, href]) =>
+    more.append(el("p", ...[["en", "Link to GitHub repository", p.link], ["de", "Link zum GitHub-Repository", german]].map(([lang, text, href]) =>
       Object.assign(el("a", text), { className: "repo", href, lang }))));
   }
-  if (p.image) card.append(Object.assign(el("img"), { src: p.image, alt: p.alt || "", loading: "lazy" }));
+  card.append(more);
   return card;
 });
+
+// Print with all details open
+addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => { d.open = true; }));
