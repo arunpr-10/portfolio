@@ -12,13 +12,13 @@ Wir haben im Team einen quadratischen Faltkern mit acht beweglichen Teilen konst
 
 **Programme und Verfahren:** SolidWorks, technische Zeichnungen, FDM-3D-Druck
 
-![Der fertige Faltkern](images/assembly.png)
+![Der fertige Faltkern](images/core-assembly-cad.png)
 
 ## Bauteile
 
 Der Kern hat einen Kernstift in der Mitte, vier Seitenteile, vier Führungen und eine Grundplatte aus zwei Teilen.
 
-![Kernstift, Seitenteil, Führung und Grundplatte](images/parts.png)
+![Kernstift, Seitenteil, Führung und Grundplatte](images/core-parts-cad.png)
 
 Von links nach rechts: Kernstift, Seitenteil, Führung und Grundplatte.
 
@@ -28,13 +28,13 @@ Der Kernstift bewegt sich zurück. Er hat schräge Flächen und zieht die Seiten
 
 | Großer Zustand | Kleiner Zustand |
 |---|---|
-| ![Der Kern ist groß](images/expanded.png) | ![Der Kern ist klein](images/collapsed.png) |
+| ![Der Kern ist groß](images/core-expanded-cad.png) | ![Der Kern ist klein](images/core-collapsed-cad.png) |
 
 Auf beiden Bildern fehlt die obere Grundplatte. So sieht man die Öffnungen für die beweglichen Teile.
 
 Danach kann man das fertige Teil leicht herausnehmen. So ist die Produktion schneller, und die Oberfläche bleibt gut.
 
-<img src="images/ejection.png" width="480" alt="Das fertige Teil löst sich vom Kern">
+<img src="images/core-ejection-cad.png" width="480" alt="Das fertige Teil löst sich vom Kern">
 
 ## Prototyp und Prüfung
 

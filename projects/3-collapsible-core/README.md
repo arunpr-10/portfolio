@@ -12,13 +12,13 @@ As a team, we designed a square collapsible core with eight moving segments and 
 
 **Tools:** SolidWorks, engineering drawing, FDM 3D printing
 
-![Assembled collapsible core](images/assembly.png)
+![Assembled collapsible core](images/core-assembly-cad.png)
 
 ## Parts
 
 The core consists of a central core pin, four side segments, four sliding guides and a two-part base plate.
 
-![Core pin, side segment, sliding guide and two-part base plate](images/parts.png)
+![Core pin, side segment, sliding guide and two-part base plate](images/core-parts-cad.png)
 
 From left to right: core pin, side segment, sliding guide and base plate.
 
@@ -28,13 +28,13 @@ When the core pin moves back, its angled faces pull the side segments and slidin
 
 | Expanded | Collapsed |
 |---|---|
-| ![Core in the expanded position](images/expanded.png) | ![Core in the collapsed position](images/collapsed.png) |
+| ![Core in the expanded position](images/core-expanded-cad.png) | ![Core in the collapsed position](images/core-collapsed-cad.png) |
 
 The upper base plate is hidden in both pictures, so that the slots for the segments are visible.
 
 The finished part can then be removed easily. This allows faster production and a good surface finish.
 
-<img src="images/ejection.png" width="480" alt="The finished part leaves the collapsed core">
+<img src="images/core-ejection-cad.png" width="480" alt="The finished part leaves the collapsed core">
 
 ## Prototype and validation
 
