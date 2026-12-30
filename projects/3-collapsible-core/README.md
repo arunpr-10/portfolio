@@ -18,7 +18,9 @@ As a team, we designed a square collapsible core with eight moving segments and 
 
 The core consists of a central core pin, four side segments, four sliding guides and a two-part base plate.
 
-![Core pin, side segments and sliding guides](images/parts.png)
+![Core pin, side segment, sliding guide and two-part base plate](images/parts.png)
+
+From left to right: core pin, side segment, sliding guide and base plate.
 
 ## How it works
 
@@ -28,9 +30,11 @@ When the core pin moves back, its angled faces pull the side segments and slidin
 |---|---|
 | ![Core in the expanded position](images/expanded.png) | ![Core in the collapsed position](images/collapsed.png) |
 
+The upper base plate is hidden in both pictures, so that the slots for the segments are visible.
+
 The finished part can then be removed easily. This allows faster production and a good surface finish.
 
-![The finished part leaves the collapsed core](images/ejection.png)
+<img src="images/ejection.png" width="480" alt="The finished part leaves the collapsed core">
 
 ## Prototype and validation
 

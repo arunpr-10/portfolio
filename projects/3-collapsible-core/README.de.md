@@ -18,7 +18,9 @@ Wir haben im Team einen quadratischen Faltkern mit acht beweglichen Teilen konst
 
 Der Kern hat einen Kernstift in der Mitte, vier Seitenteile, vier Führungen und eine Grundplatte aus zwei Teilen.
 
-![Kernstift, Seitenteile und Führungen](images/parts.png)
+![Kernstift, Seitenteil, Führung und Grundplatte](images/parts.png)
+
+Von links nach rechts: Kernstift, Seitenteil, Führung und Grundplatte.
 
 ## So funktioniert es
 
@@ -28,9 +30,11 @@ Der Kernstift bewegt sich zurück. Er hat schräge Flächen und zieht die Seiten
 |---|---|
 | ![Der Kern ist groß](images/expanded.png) | ![Der Kern ist klein](images/collapsed.png) |
 
+Auf beiden Bildern fehlt die obere Grundplatte. So sieht man die Öffnungen für die beweglichen Teile.
+
 Danach kann man das fertige Teil leicht herausnehmen. So ist die Produktion schneller, und die Oberfläche bleibt gut.
 
-![Das fertige Teil löst sich vom Kern](images/ejection.png)
+<img src="images/ejection.png" width="480" alt="Das fertige Teil löst sich vom Kern">
 
 ## Prototyp und Prüfung
 
