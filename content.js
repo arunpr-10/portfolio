@@ -46,10 +46,10 @@ const projects = [
       de: "Ein Vergleich von kapazitiven und piezoelektrischen Mikrofonen, zum Beispiel für Handys und Kopfhörer. Verglichen wurden Empfindlichkeit, Rauschen und Stromverbrauch. So kann man leichter das richtige Mikrofon für ein Gerät auswählen. In MATLAB wurde modelliert, wie sich ein kleiner Balken durch Schall bewegt."
     },
     tools: "MATLAB",
-    video: "projects/4-mems-microphones/images/beam-bending.mp4",
-    start: 1,
-    image: "projects/4-mems-microphones/images/beam-bending.png",
-    alt: { en: "Animation: a tiny cantilever beam bends up and down during one sound wave", de: "Animation: Ein kleiner Balken bewegt sich durch eine Schallwelle nach oben und unten" },
+    video: "projects/4-mems-microphones/images/beam-wave.mp4",
+    start: 0.76,
+    image: "projects/4-mems-microphones/images/beam-wave.png",
+    alt: { en: "Animation: a tiny cantilever beam bends up and down and its tip draws the sound wave", de: "Animation: Ein kleiner Balken bewegt sich nach oben und unten und seine Spitze zeichnet die Schallwelle" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/4-mems-microphones"
   },
 ];
