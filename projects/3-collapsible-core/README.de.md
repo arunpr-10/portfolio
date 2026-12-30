@@ -36,6 +36,22 @@ Danach kann man das fertige Teil leicht herausnehmen. So ist die Produktion schn
 
 Wir haben den Prototyp mit einem FDM-3D-Drucker gedruckt. Danach haben wir in SolidWorks geprüft, wie der Kern funktioniert. Dafür haben wir die Bewegung mit einer Baugruppe aus mehreren Teilen simuliert.
 
+## Code
+
+Die Bauteile gibt es auch als Lua-Skripte für das CAD-Programm IceSL. Alle Maße sind Parameter. Man kann die Größe vom Kern mit Reglern ändern.
+
+| Datei | Inhalt |
+|---|---|
+| `Assembly.lua` | Ganze Baugruppe mit Reglern für die Bewegung, die Kappe und eine Schnittansicht |
+| `Parameters.lua` | Maße, Schrumpfung in Prozent und Funktionen für die Form |
+| `Sides.lua`, `Corners.lua` | Seitenteile und Führungen in den Ecken |
+| `CentrePinTrial.lua` | Kernstift |
+| `SidesScaledUp.lua`, `CornersScaledUp.lua` | Etwas größere Formen für die Aussparungen im Kernstift |
+| `UnderCut.lua` | Kappe mit Hinterschneidung, das ist das fertige Teil |
+| `New_Base.lua` | Grundplatte aus zwei Teilen mit Löchern für Schrauben |
+
+So sieht man die Bewegung: Den Ordner `code` herunterladen, `Assembly.lua` in IceSL öffnen und die Regler "Movement" und "Remove Cap" benutzen.
+
 ## Anwendungen
 
 - Gehäuse für Schalter mit Verriegelung innen

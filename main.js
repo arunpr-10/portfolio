@@ -37,9 +37,11 @@ fill("projects", projects, p => {
     // A project with a video shows it as a silent loop; visitors who prefer less motion start it themselves
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const pic = p.video
-      ? Object.assign(el("video"), { src: p.video, poster: p.image, muted: true, loop: true, playsInline: true, controls: true, autoplay: !calm })
+      ? Object.assign(el("video"), { src: p.video, poster: p.image, muted: true, loop: true, playsInline: true, controls: calm, autoplay: !calm })
       : Object.assign(el("img"), { src: p.image, loading: "lazy" });
     pic.dataset.en = p.alt.en; pic.dataset.de = p.alt.de;
+    // No player bar: a click pauses the loop or starts it again
+    if (p.video && !calm) pic.addEventListener("click", () => pic.paused ? pic.play() : pic.pause());
     row.prepend(pic);
   }
   return row;

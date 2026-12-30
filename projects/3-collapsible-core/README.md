@@ -36,6 +36,22 @@ The finished part can then be removed easily. This allows faster production and 
 
 We printed the prototype on an FDM machine. To check how the core works, we simulated its movement with a multi-component CAD assembly in SolidWorks.
 
+## Code
+
+The parts are also described in Lua scripts for the CAD program IceSL. All dimensions come from parameters, so the size of the core can be changed with sliders.
+
+| File | Contents |
+|---|---|
+| `Assembly.lua` | Complete assembly with sliders for the movement, the cap and a section view |
+| `Parameters.lua` | Dimensions, collapse percentage and shape functions |
+| `Sides.lua`, `Corners.lua` | Side segments and sliding guides in the corners |
+| `CentrePinTrial.lua` | Core pin |
+| `SidesScaledUp.lua`, `CornersScaledUp.lua` | Slightly larger shapes that cut the channels into the core pin |
+| `UnderCut.lua` | Cap with undercut, the molded part |
+| `New_Base.lua` | Two-part base plate with slots and screw holes |
+
+To see the movement, download the `code` folder, open `Assembly.lua` in IceSL and use the sliders "Movement" and "Remove Cap".
+
 ## Applications
 
 - Switch housings with internal locking
