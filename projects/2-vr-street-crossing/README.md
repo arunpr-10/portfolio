@@ -10,7 +10,7 @@ I led a team of seven students in developing a simulator in which users cross a 
 
 **Tools:** Unity, C#, Meta Quest 3, Meta XR SDK, Blender
 
-![First-person view with a row of coins leading across the road](images/user-view.jpg)
+![The player follows coins across the road to the campus](images/player-crossing.jpg)
 
 ## Features
 
@@ -31,7 +31,7 @@ I led a team of seven students in developing a simulator in which users cross a 
 |---|---|
 | ![Traffic system in the Unity editor](images/traffic-system.jpg) | ![A virtual pedestrian choosing a new destination](images/virtual-pedestrians.jpg) |
 
-![Score display in the simulation](images/score-system.jpg)
+![View through the headset: coins lead across the road](images/user-view.jpg)
 
 ## Code
 

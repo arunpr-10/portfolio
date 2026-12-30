@@ -10,7 +10,7 @@ Ich habe ein Team von sieben Studenten geleitet. Das Team hat einen Simulator en
 
 **Programme und Geräte:** Unity, C#, Meta Quest 3, Meta XR SDK, Blender
 
-![Blick durch die VR-Brille: Münzen zeigen den Weg über die Straße](images/user-view.jpg)
+![Die Spielfigur folgt den Münzen über die Straße zum Campus](images/player-crossing.jpg)
 
 ## Funktionen
 
@@ -31,7 +31,7 @@ Ich habe ein Team von sieben Studenten geleitet. Das Team hat einen Simulator en
 |---|---|
 | ![Der Verkehr im Unity-Editor](images/traffic-system.jpg) | ![Ein virtueller Fußgänger wählt ein neues Ziel](images/virtual-pedestrians.jpg) |
 
-![Anzeige der Punkte in der Simulation](images/score-system.jpg)
+![Blick durch die VR-Brille: Münzen zeigen den Weg über die Straße](images/user-view.jpg)
 
 ## Code
 

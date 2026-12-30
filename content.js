@@ -21,8 +21,8 @@ const projects = [
       de: "Dieser Simulator führt die Nutzer über eine Straße mit viel Verkehr vor einem virtuellen Modell der Technischen Hochschule Deggendorf. Es gibt drei Level und vor jedem Level eine Anleitung. So kann man sicherer untersuchen, wie Fußgänger den Verkehr einschätzen."
     },
     tools: "Unity, Meta Quest 3, Meta XR SDK",
-    image: "projects/2-vr-street-crossing/images/user-view.jpg",
-    alt: { en: "View through the headset: coins lead across the road to the campus", de: "Blick durch die VR-Brille: Münzen führen über die Straße zum Campus" },
+    image: "projects/2-vr-street-crossing/images/player-crossing.jpg",
+    alt: { en: "The player follows coins across the road to the campus", de: "Die Spielfigur folgt den Münzen über die Straße zum Campus" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/2-vr-street-crossing"
   },
   {
