@@ -6,7 +6,7 @@ Studienprojekt, Technische Hochschule Deggendorf, Deutschland
 Fallstudie: Mechatronische Systemsimulation, Oktober 2024 bis Januar 2025  
 Teamprojekt
 
-MEMS-Mikrofone sind sehr kleine Mikrofone auf einem Chip. Man findet sie in Handys, Kopfhörern und Hörgeräten. Wir haben in einem Team von sechs Studenten die zwei wichtigsten Arten verglichen. Wir haben auch untersucht, wie man sie verbessern kann.
+MEMS-Mikrofone sind sehr kleine Mikrofone auf einem Chip. Man findet sie in Handys, Kopfhörern und Hörgeräten. In diesem Projekt hat ein Team von sechs Studenten die zwei wichtigsten Arten verglichen und untersucht, wie man sie verbessern kann.
 
 | | Kapazitiv | Piezoelektrisch |
 |---|---|---|
@@ -16,7 +16,7 @@ MEMS-Mikrofone sind sehr kleine Mikrofone auf einem Chip. Man findet sie in Hand
 
 ## Simulation
 
-Mit MATLAB haben wir ein Modell erstellt. Es zeigt, wie sich ein sehr kleiner Balken durch Schall bewegt.
+Das Modell wurde in MATLAB erstellt. Es zeigt, wie sich ein sehr kleiner Balken durch Schall bewegt.
 
 Die Animation zeigt die berechnete Bewegung von einem Balken aus Silizium bei einem Ton mit 1 kHz und 160 dB. Der Balken ist 100 µm lang und 1 µm dick.
 

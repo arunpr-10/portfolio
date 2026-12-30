@@ -6,7 +6,7 @@ Studienprojekt, Technische Hochschule Deggendorf, Deutschland
 März 2025 bis Juli 2025  
 Note: 1,0
 
-Ich habe ein Team von sieben Studenten geleitet. Wir haben einen Simulator entwickelt. Man trägt eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen.
+Ich habe ein Team von sieben Studenten geleitet. Das Team hat einen Simulator entwickelt. Man trägt eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen.
 
 **Programme und Geräte:** Unity, Meta Quest 3, Meta XR SDK, Blender
 
@@ -17,7 +17,7 @@ Ich habe ein Team von sieben Studenten geleitet. Wir haben einen Simulator entwi
 - Es gibt drei Level. Die Autos werden schneller, der Verkehr wird dichter und es gibt mehr Ablenkung.
 - Das System erkennt die Bewegungen vom ganzen Körper ohne zusätzliche Geräte.
 - Die Autos folgen festen Punkten. Sie erscheinen und verschwinden am Ende der Straße.
-- Virtuelle Fußgänger finden ihren Weg selbst. Dafür benutzen wir NavMesh von Unity.
+- Virtuelle Fußgänger finden ihren Weg selbst. Dafür wird NavMesh von Unity benutzt.
 - Münzen zeigen den sicheren Weg über die Straße, und man bekommt für sie Punkte.
 - Kurze Szenen erklären die Aufgabe in jedem Level.
 

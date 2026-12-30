@@ -34,7 +34,7 @@ const projects = [
     },
     tools: { en: "SolidWorks, IceSL, Lua, engineering drawing, FDM 3D printing", de: "SolidWorks, IceSL, Lua, technische Zeichnungen, FDM-3D-Druck" },
     video: "projects/3-collapsible-core/images/core-ejection.mp4",
-    image: "projects/3-collapsible-core/images/core-ejection.png",
+    image: "projects/3-collapsible-core/images/core-closed.png",
     alt: { en: "Animation: the pin moves down, the core folds inwards and the pink cap comes off", de: "Animation: Der Stift geht nach unten, der Kern klappt nach innen und die rosa Kappe löst sich" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/3-collapsible-core"
   },
@@ -47,6 +47,7 @@ const projects = [
     },
     tools: "MATLAB",
     video: "projects/4-mems-microphones/images/beam-bending.mp4",
+    start: 1,
     image: "projects/4-mems-microphones/images/beam-bending.png",
     alt: { en: "Animation: a tiny cantilever beam bends up and down during one sound wave", de: "Animation: Ein kleiner Balken bewegt sich durch eine Schallwelle nach oben und unten" },
     link: "https://github.com/arunpr-10/portfolio/tree/main/projects/4-mems-microphones"

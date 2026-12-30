@@ -8,7 +8,7 @@ Team project, grade: 2.0
 
 A core shapes the inside of a plastic part during injection molding. If the part has internal features such as locking edges, a rigid core cannot be pulled out without damaging it. A collapsible core solves this problem: it folds inwards and releases the part.
 
-As a team, we designed a square collapsible core with eight moving segments and built a prototype. The DME S-Core served as the reference.
+In this team project, a square collapsible core with eight moving segments was designed and a prototype was built. The DME S-Core served as the reference.
 
 **Tools:** SolidWorks, IceSL, Lua, engineering drawing, FDM 3D printing
 
@@ -38,7 +38,7 @@ The finished part can then be removed easily. This allows faster production and 
 
 ## Prototype and validation
 
-We printed the prototype on an FDM machine. To check how the core works, we simulated its movement with a multi-component CAD assembly in SolidWorks.
+The prototype was printed on an FDM machine. To check how the core works, its movement was simulated with a multi-component CAD assembly in SolidWorks.
 
 ## Code
 

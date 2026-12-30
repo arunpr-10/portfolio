@@ -6,7 +6,7 @@ Study project, Technische Hochschule Deggendorf, Germany
 Case Study: Mechatronic System Simulation, October 2024 to January 2025  
 Team project
 
-MEMS microphones are tiny sound sensors made on silicon chips. They are used in phones, headphones and hearing aids. As a team of six, we compared the two main types and looked at how they can be improved.
+MEMS microphones are tiny sound sensors made on silicon chips. They are used in phones, headphones and hearing aids. In this project, a team of six compared the two main types and examined how they can be improved.
 
 | | Capacitive | Piezoelectric |
 |---|---|---|
@@ -16,7 +16,7 @@ MEMS microphones are tiny sound sensors made on silicon chips. They are used in 
 
 ## Simulation
 
-We used MATLAB to model how a tiny cantilever beam bends under sound pressure.
+The bending of a tiny cantilever beam under sound pressure was modelled in MATLAB.
 
 The animation shows the calculated bending of a silicon beam, 100 µm long and 1 µm thick, for a 1 kHz tone at 160 dB.
 

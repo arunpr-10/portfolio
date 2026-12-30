@@ -5,7 +5,7 @@
 Studienprojekt, Technische Hochschule Deggendorf, Deutschland  
 Oktober 2025 bis Februar 2026
 
-Ich habe ein Team von sechs Studenten geleitet. Wir haben ein Navigationssystem für den Roboter Unitree Go2 entwickelt. Er hat vier Beine und soll auf dem Campus Post von einem Gebäude zum anderen bringen. Mit diesem System ist der Roboter von der Poststelle zum Ziel gelaufen und hat dabei Hindernisse vermieden.
+Ich habe ein Team von sechs Studenten geleitet. Das Team hat ein Navigationssystem für den Roboter Unitree Go2 entwickelt. Er hat vier Beine und soll auf dem Campus Post von einem Gebäude zum anderen bringen. Mit diesem System ist der Roboter von der Poststelle zum Ziel gelaufen und hat dabei Hindernisse vermieden.
 
 **Hardware:** Unitree Go2, ESP32, GPS-Empfänger NEO-6, Orientierungssensor BNO055, Ultraschallsensoren HC-SR04, OLED-Display  
 **Software:** Arduino (C++), HTML und JavaScript für die Webseite

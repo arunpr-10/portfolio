@@ -8,7 +8,7 @@ Teamprojekt, Note: 2,0
 
 Beim Spritzgießen formt ein Kern die Innenseite von einem Kunststoffteil. Manche Teile haben innen Kanten. Einen normalen Kern kann man dann nicht herausziehen, ohne das Teil zu beschädigen. Ein Faltkern löst dieses Problem: Er wird kleiner und gibt das Teil frei.
 
-Wir haben im Team einen quadratischen Faltkern mit acht beweglichen Teilen konstruiert und einen Prototyp hergestellt. Unser Vorbild war der DME S-Core.
+In diesem Teamprojekt wurde ein quadratischer Faltkern mit acht beweglichen Teilen konstruiert und ein Prototyp hergestellt. Das Vorbild war der DME S-Core.
 
 **Programme und Verfahren:** SolidWorks, IceSL, Lua, technische Zeichnungen, FDM-3D-Druck
 
@@ -38,7 +38,7 @@ Danach kann man das fertige Teil leicht herausnehmen. So ist die Produktion schn
 
 ## Prototyp und Prüfung
 
-Wir haben den Prototyp mit einem FDM-3D-Drucker gedruckt. Danach haben wir in SolidWorks geprüft, wie der Kern funktioniert. Dafür haben wir die Bewegung mit einer Baugruppe aus mehreren Teilen simuliert.
+Der Prototyp wurde mit einem FDM-3D-Drucker gedruckt. Die Funktion vom Kern wurde in SolidWorks geprüft. Dafür wurde die Bewegung mit einer Baugruppe aus mehreren Teilen simuliert.
 
 ## Code
 

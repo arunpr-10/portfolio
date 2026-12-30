@@ -25,6 +25,21 @@ function fill(id, items, make) {
 fill("coursework", coursework, t => el("li", ...both(t)));
 fill("skillgroups", skills, g => el("article", el("h3", ...both(g.group)), Object.assign(el("ul", ...g.items.map(t => el("li", ...both(t)))), { className: "tags" })));
 fill("softskills", softSkills, t => el("li", ...both(t)));
+// A video plays only while the cursor is on it; on a touch screen, a tap starts and stops it
+function hoverClip(video, start) {
+  const clip = Object.assign(el("div", video), { className: "clip" });
+  const rewind = () => { video.currentTime = start; };
+  const play = () => { video.play().catch(() => {}); };
+  const stop = () => { video.pause(); rewind(); };
+  video.addEventListener("loadedmetadata", rewind, { once: true });
+  video.addEventListener("play", () => clip.classList.add("on"));
+  video.addEventListener("pause", () => clip.classList.remove("on"));
+  clip.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") play(); });
+  clip.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") stop(); });
+  clip.addEventListener("click", e => { if (e.pointerType !== "mouse") video.paused ? play() : stop(); });
+  video.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); video.paused ? play() : stop(); } });
+  return clip;
+}
 fill("projects", projects, p => {
   const info = el("div", el("h3", ...both(p.name)), Object.assign(el("p", ...both(p.meta)), { className: "meta" }), el("p", ...both(p.text)));
   if (p.tools) info.append(Object.assign(el("p", ...(p.tools.en ? both(p.tools) : [p.tools])), { className: "meta" }));
@@ -34,15 +49,11 @@ fill("projects", projects, p => {
     Object.assign(el("a", text), { className: "button", href, lang })));
   const row = el("article", info);
   if (p.image) {
-    // A project with a video shows it as a silent loop; visitors who prefer less motion start it themselves
-    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const pic = p.video
-      ? Object.assign(el("video"), { src: p.video, poster: p.image, muted: true, loop: true, playsInline: true, controls: calm, autoplay: !calm })
+      ? Object.assign(el("video"), { src: p.video, poster: p.image, muted: true, loop: true, playsInline: true, preload: "auto", tabIndex: 0 })
       : Object.assign(el("img"), { src: p.image, loading: "lazy" });
     pic.dataset.en = p.alt.en; pic.dataset.de = p.alt.de;
-    // No player bar: a click pauses the loop or starts it again
-    if (p.video && !calm) pic.addEventListener("click", () => pic.paused ? pic.play() : pic.pause());
-    row.prepend(pic);
+    row.prepend(p.video ? hoverClip(pic, p.start || 0) : pic);
   }
   return row;
 });

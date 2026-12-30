@@ -5,13 +5,13 @@
 Bachelorarbeit, CSIR-National Aerospace Laboratories, Abteilung für Antriebe, Bengaluru, Indien  
 Oktober 2021 bis Juni 2022
 
-In diesem Projekt haben wir den Rotor von einem Axialverdichter untersucht. Das ist ein wichtiger Teil von einem Flugzeugtriebwerk. Unsere Frage war: Wie ändern sich die Schwingungen, wenn die Schaufeln nicht ganz genau gefertigt sind? Ich habe in einem Team von Studenten gearbeitet.
+In diesem Projekt wurde der Rotor von einem Axialverdichter untersucht. Das ist ein wichtiger Teil von einem Flugzeugtriebwerk. Die Frage war: Wie ändern sich die Schwingungen, wenn die Schaufeln nicht ganz genau gefertigt sind? Ich habe in einem Team von Studenten gearbeitet.
 
 **Programme:** CATIA V5, ANSYS Mechanical
 
 ## Modellierung
 
-Wir haben den Rotor und verschiedene Schaufeln in CATIA V5 modelliert.
+Der Rotor und verschiedene Schaufeln wurden in CATIA V5 modelliert.
 
 | Rotor | Verschiedene Schaufeln im Vergleich mit dem Original |
 |---|---|
@@ -19,7 +19,7 @@ Wir haben den Rotor und verschiedene Schaufeln in CATIA V5 modelliert.
 
 ## Simulation
 
-Mit ANSYS Mechanical haben wir die Schwingungen simuliert. Dabei haben wir auch die Belastung durch die Drehung beachtet. Der Rotor ist symmetrisch. Deshalb war nur ein Teil für die Simulation nötig. Die Farben zeigen die Verformung: Blau bedeutet wenig, Rot bedeutet viel.
+Die Schwingungen wurden mit ANSYS Mechanical simuliert. Dabei wurde auch die Belastung durch die Drehung beachtet. Der Rotor ist symmetrisch. Deshalb war nur ein Teil für die Simulation nötig. Die Farben zeigen die Verformung: Blau bedeutet wenig, Rot bedeutet viel.
 
 | Biegung | Torsion | Biegung und Torsion zusammen |
 |---|---|---|
