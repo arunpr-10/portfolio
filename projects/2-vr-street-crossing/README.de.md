@@ -8,7 +8,7 @@ Note: 1,0
 
 Ich habe ein Team von sieben Studenten geleitet. Das Team hat einen Simulator entwickelt. Man trägt eine VR-Brille und geht über eine Straße mit viel Verkehr. Die Straße liegt vor unserer Hochschule. So kann man ohne Gefahr untersuchen, wie Fußgänger den Verkehr einschätzen.
 
-**Programme und Geräte:** Unity, Meta Quest 3, Meta XR SDK, Blender
+**Programme und Geräte:** Unity, C#, Meta Quest 3, Meta XR SDK, Blender
 
 ![Blick durch die VR-Brille: Münzen zeigen den Weg über die Straße](images/user-view.jpg)
 
@@ -32,6 +32,21 @@ Ich habe ein Team von sieben Studenten geleitet. Das Team hat einen Simulator en
 | ![Der Verkehr im Unity-Editor](images/traffic-system.jpg) | ![Ein virtueller Fußgänger wählt ein neues Ziel](images/virtual-pedestrians.jpg) |
 
 ![Anzeige der Punkte in der Simulation](images/score-system.jpg)
+
+## Code
+
+Diese C#-Skripte steuern die Simulation in Unity.
+
+| Ordner | Inhalt |
+|---|---|
+| `code/Levels` | Nächstes Level laden, Level neu starten und zwischen den Szenen überblenden |
+| `code/Pedestrians` | Virtuelle Fußgänger erstellen und zu zufälligen Zielen gehen lassen |
+| `code/Traffic` | Autos am Ende der Straße entfernen |
+| `code/Coins` | Münzen sammeln und Punkte anzeigen |
+| `code/Story` | Text Buchstabe für Buchstabe zeigen, passend zur Sprachaufnahme |
+| `code/Player` | Position der Person speichern und nach einem Szenenwechsel wieder laden |
+
+Die Skripte sind zum Lesen gedacht. Das ganze Unity-Projekt ist nicht hier, weil es sehr groß ist und Assets von anderen Anbietern enthält.
 
 ## Hinweis zu den Modellen
 

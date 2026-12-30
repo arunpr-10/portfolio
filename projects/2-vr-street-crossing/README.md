@@ -8,7 +8,7 @@ Grade: 1.0 (the best possible grade in Germany)
 
 I led a team of seven students in developing a simulator in which users cross a busy road wearing a VR headset. Set on a virtual version of our university campus, it offers a safe and repeatable way to study how pedestrians judge traffic.
 
-**Tools:** Unity, Meta Quest 3, Meta XR SDK, Blender
+**Tools:** Unity, C#, Meta Quest 3, Meta XR SDK, Blender
 
 ![First-person view with a row of coins leading across the road](images/user-view.jpg)
 
@@ -32,6 +32,21 @@ I led a team of seven students in developing a simulator in which users cross a 
 | ![Traffic system in the Unity editor](images/traffic-system.jpg) | ![A virtual pedestrian choosing a new destination](images/virtual-pedestrians.jpg) |
 
 ![Score display in the simulation](images/score-system.jpg)
+
+## Code
+
+These C# scripts control the simulation in Unity.
+
+| Folder | Contents |
+|---|---|
+| `code/Levels` | Change to the next level, restart a level and fade between scenes |
+| `code/Pedestrians` | Create virtual pedestrians near the user and let them walk to random destinations on the NavMesh |
+| `code/Traffic` | Remove vehicles at the end of the road |
+| `code/Coins` | Collect coins and show the score |
+| `code/Story` | Show the story text letter by letter in time with the voice recording |
+| `code/Player` | Save the position of the user and restore it after a scene change |
+
+The scripts are meant for reading. The complete Unity project is not part of this repository because of its size and the third-party assets.
 
 ## Credits
 
