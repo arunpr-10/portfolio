@@ -124,7 +124,7 @@ const skills = [
       { en: "ESP32", de: "ESP32" },
       { en: "GNSS", de: "GNSS" },
       { en: "IMU", de: "IMU" },
-      { en: "Ultrasonic sensors", de: "Ultraschallsensoren" },
+      { en: "Ultrasonic sensors", de: "Ultrasonic sensors" },
       { en: "LiDAR", de: "LiDAR" }
     ]
   },
