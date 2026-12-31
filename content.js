@@ -5,7 +5,7 @@ const projects = [
     name: { en: "Autonomous Navigation System on a Quadruped Robot for Package Transportation", de: "Autonomes Navigationssystem auf einem vierbeinigen Roboter zum Transport von Paketen" },
     meta: { en: "October 2025 to February 2026 · Team lead, team of six", de: "Oktober 2025 bis Februar 2026 · Teamleitung, sechs Studenten" },
     text: {
-      en: "A navigation system that guides the four-legged robot Unitree Go2 across Technische Hochschule Deggendorf to deliver mail. It fuses IMU and GNSS data for stable, straight walking and uses ultrasonic sensors and LiDAR to detect near and far obstacles.",
+      en: "A navigation system that guides the four-legged robot Unitree Go2 across Technische Hoch\u00adschule Deggen\u00addorf to deliver mail. It fuses IMU and GNSS data for stable, straight walking and uses ultrasonic sensors and LiDAR to detect near and far obstacles.",
       de: "Ein Navigationssystem für den vierbeinigen Roboter Unitree Go2, der an der Technischen Hochschule Deggendorf Post bringt. Mit IMU und GNSS läuft er stabil und gerade. Mit Ultraschall und LiDAR erkennt er nahe und weite Hindernisse."
     },
     tools: "Unitree Go2, ESP32, Arduino (C++), LiDAR, IMU, GNSS",
