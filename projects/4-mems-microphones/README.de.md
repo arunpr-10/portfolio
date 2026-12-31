@@ -27,3 +27,9 @@ Das Modell wurde in MATLAB erstellt. Es zeigt, wie sich ein sehr kleiner Balken 
 Die Animation zeigt die berechnete Bewegung von einem Balken aus Silizium bei einem Ton mit 1 kHz und 160 dB. Der Balken ist 100 µm lang und 1 µm dick. Der Schalldruck bewegt den Balken (orange) nach oben und unten. Seine Spitze zeichnet die Schallwelle (blau) und bewegt sich maximal etwa 2,7 µm. Die Bewegung ist größer gezeichnet als in Wirklichkeit.
 
 ![Animation: Ein kleiner Balken bewegt sich und seine Spitze zeichnet die Schallwelle](images/beam-labelled-de.gif)
+
+Die zwei Diagramme zeigen die gleiche Berechnung genauer.
+
+| Bewegung über die Länge vom Balken | Bewegung der Spitze in einer Schallwelle |
+|---|---|
+| ![Diagramm: Die Bewegung ist am freien Ende am größten, etwa 2,7 µm](images/graph-beam-de.png) | ![Diagramm: Die Spitze bewegt sich in einer Millisekunde zwischen +2,7 und −2,7 µm](images/graph-tip-de.png) |
