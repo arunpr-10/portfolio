@@ -42,8 +42,8 @@ const projects = [
     name: { en: "Micro-Electro-Mechanical System (MEMS) Microphone", de: "Mikrofon als mikroelektromechanisches System (MEMS)" },
     meta: { en: "October 2024 to January 2025 · Team of six", de: "Oktober 2024 bis Januar 2025 · Team mit sechs Studenten" },
     text: {
-      en: "MEMS microphones are tiny sound sensors in phones and hearing aids. By comparing the sensitivity, noise, robustness and power consumption of the two main types, this project identified the right type for each use: capacitive for clear sound in phones and headphones, piezoelectric for robust devices in healthcare and aerospace. A MATLAB model shows how sound pressure bends a tiny cantilever beam.",
-      de: "MEMS-Mikrofone sind sehr kleine Mikrofone in Handys und Hörgeräten. In diesem Projekt wurden Empfindlichkeit, Rauschen, Robustheit und Stromverbrauch der zwei wichtigsten Arten verglichen. Das Ergebnis: Kapazitive Mikrofone passen gut zu Handys und Kopfhörern. Piezoelektrische Mikrofone sind robuster und passen gut zu Medizin und Luftfahrt. Ein Modell in MATLAB zeigt, wie Schall einen kleinen Balken bewegt."
+      en: "MEMS microphones are tiny sound sensors in phones and hearing aids. Comparing the two main types by sensitivity, noise and robustness showed that capacitive ones suit phones and headphones, while piezoelectric ones suit healthcare and aerospace. The bending of a tiny beam under sound pressure was modelled in MATLAB.",
+      de: "MEMS-Mikrofone sind sehr kleine Mikrofone in Handys und Hörgeräten. Der Vergleich zeigt: Kapazitive Mikrofone rauschen wenig und passen zu Handys und Kopfhörern. Piezoelektrische sind robuster und passen zu Medizin und Luftfahrt. In MATLAB wurde modelliert, wie Schall einen kleinen Balken bewegt."
     },
     tools: "MATLAB",
     video: "projects/4-mems-microphones/images/beam-wave.mp4",
@@ -93,7 +93,7 @@ const skills = [
     group: { en: "CAD", de: "CAD" },
     items: [
       { en: "CATIA V5 (incl. VBA macros)", de: "CATIA V5 (mit VBA-Makros)" },
-      { en: "Solid Edge", de: "Solid Edge" },
+      { en: "SolidWorks", de: "SolidWorks" },
       { en: "Onshape", de: "Onshape" },
       { en: "Fusion 360", de: "Fusion 360" }
     ]
@@ -125,6 +125,7 @@ const skills = [
       { en: "NEO-6 GPS receiver", de: "GPS-Empfänger NEO-6" },
       { en: "BNO055 orientation sensor", de: "Orientierungssensor BNO055" },
       { en: "HC-SR04 ultrasonic sensors", de: "Ultraschallsensoren HC-SR04" },
+      { en: "LiDAR", de: "LiDAR" },
       { en: "OLED display", de: "OLED-Display" }
     ]
   },
@@ -145,14 +146,9 @@ const skills = [
     ]
   },
   {
-    group: { en: "Technical documentation", de: "Technische Dokumentation" },
+    group: { en: "Documentation and quality", de: "Dokumentation und Qualität" },
     items: [
-      { en: "Technical drawings with GD&T", de: "Technische Zeichnungen mit GD&T" }
-    ]
-  },
-  {
-    group: { en: "Quality", de: "Qualität" },
-    items: [
+      { en: "Technical drawings with GD&T", de: "Technische Zeichnungen mit GD&T" },
       { en: "ISO 13485", de: "ISO 13485" }
     ]
   },
