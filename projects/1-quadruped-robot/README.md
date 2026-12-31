@@ -10,6 +10,12 @@ I led a team of six students in developing a navigation system that guides a fou
 **Hardware:** Unitree Go2, ESP32, NEO-6 GPS receiver, BNO055 orientation sensor, HC-SR04 ultrasonic sensors, OLED display  
 **Software:** Arduino (C++), HTML and JavaScript for the web page
 
+## Delivery route
+
+The robot walks across the campus in Deggendorf from building B to building H.
+
+<img src="images/delivery-route-en.png" width="700" alt="Map of the campus with the delivery route from building B to building H">
+
 ## How it works
 
 1. The user selects a destination on a web page hosted by the robot's controller.

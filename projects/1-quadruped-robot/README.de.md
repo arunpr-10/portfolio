@@ -10,6 +10,12 @@ Ich habe ein Team von sechs Studenten geleitet. Das Team hat ein Navigationssyst
 **Hardware:** Unitree Go2, ESP32, GPS-Empfänger NEO-6, Orientierungssensor BNO055, Ultraschallsensoren HC-SR04, OLED-Display  
 **Software:** Arduino (C++), HTML und JavaScript für die Webseite
 
+## Lieferweg
+
+Der Roboter läuft über den Campus in Deggendorf von Gebäude B zu Gebäude H.
+
+<img src="images/delivery-route-de.png" width="700" alt="Karte vom Campus mit dem Weg von Gebäude B zu Gebäude H">
+
 ## So funktioniert es
 
 1. Man wählt auf einer Webseite ein Ziel aus. Die Webseite läuft auf dem Controller des Roboters.
