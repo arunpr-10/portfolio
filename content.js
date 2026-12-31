@@ -122,11 +122,10 @@ const skills = [
     group: { en: "Electronics", de: "Elektronik" },
     items: [
       { en: "ESP32", de: "ESP32" },
-      { en: "NEO-6 GPS receiver", de: "GPS-Empfänger NEO-6" },
-      { en: "BNO055 orientation sensor", de: "Orientierungssensor BNO055" },
-      { en: "HC-SR04 ultrasonic sensors", de: "Ultraschallsensoren HC-SR04" },
-      { en: "LiDAR", de: "LiDAR" },
-      { en: "OLED display", de: "OLED-Display" }
+      { en: "GNSS", de: "GNSS" },
+      { en: "IMU", de: "IMU" },
+      { en: "Ultrasonic sensors", de: "Ultraschallsensoren" },
+      { en: "LiDAR", de: "LiDAR" }
     ]
   },
   {
