@@ -48,7 +48,7 @@ details .points{margin-top:8px;max-width:none}
 .skills{display:grid;gap:30px}.skills h3{font-size:1.1rem}h4{font-weight:600;line-height:1.3}
 .hero p.about{font-size:1.125rem;color:var(--soft);margin:22px 0 28px;max-width:36em}
 .subjects{display:block;margin-top:4px;font-size:1rem;line-height:1.65;color:var(--soft)}.subjects li{display:inline;padding:0;border:0;line-height:inherit}.subjects li:not(:last-child)::after{content:" · "}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.tags li{border:1px solid var(--line);border-radius:4px;padding:6px 14px}
+.tags{display:block}.tags li{display:inline-block;border:0;padding:0;margin-right:.35em;line-height:1.6}.tags li:not(:last-child)::after{content:","}
 .edu{display:grid;gap:48px}.edu article{display:grid;gap:4px}
 ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 40px}li{padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}
 .contact{display:grid;grid-template-columns:max-content 1fr;gap:10px 20px;margin:0;font-size:1.125rem}.contact dt{color:var(--soft)}.contact dd{margin:0;overflow-wrap:anywhere}
@@ -59,8 +59,9 @@ ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,
  .contact{font-size:1rem;column-gap:14px}
  .projects article{grid-template-columns:minmax(0,1fr);padding:32px 0}.projects article:nth-child(even)>:is(img,.clip){order:0}.projects :is(img,video){justify-self:start;max-height:300px}.projects video{justify-self:center;max-height:400px}
 }
-/* Skills: name on the left, entries on the right */
-@media(min-width:1000px){.skills article,#softskills{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:start}.skills{gap:22px}.skills h3{font-size:1rem;padding-top:7px}.skills .tags{margin-top:0}}
+/* Skills: simple rows, name on the left, entries on the right */
+.skills{gap:0}.skills article,#softskills{padding:13px 0;border-top:1px solid var(--line)}#skillgroups article:first-child{border-top:0;padding-top:0}.skills h3{font-size:1.0625rem}
+@media(min-width:800px){.skills article,#softskills{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline}}
 /* Justified project texts; on phones the lines are too short for it */
 @media (min-width:700px){.projects p:not(.meta){text-align:justify;hyphens:auto;hyphenate-limit-chars:7 3 3}}
 @media print{.bar{display:none}}
