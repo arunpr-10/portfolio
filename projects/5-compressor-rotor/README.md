@@ -1,11 +1,11 @@
-# Compressor rotor vibration analysis
+# Effect of Non-Uniform Blade Geometry on Vibration Characteristics of Compressor Rotor
 
 **English** | [Deutsch](README.de.md)
 
 Bachelor's thesis, CSIR-National Aerospace Laboratories, Propulsion Division, Bengaluru, India  
 October 2021 to June 2022
 
-This project investigated how small manufacturing deviations in the blades affect the vibration behaviour of an axial compressor rotor, a key component of aircraft engines. It was carried out in a student team.
+This project investigated how small manufacturing deviations in the blades affect the vibration behaviour of an axial compressor rotor, a key component of aircraft engines.
 
 **Tools:** CATIA V5, ANSYS Mechanical
 
@@ -28,8 +28,6 @@ Pre-stressed modal analyses were run in ANSYS Mechanical. Because the rotor is c
 ## Result
 
 The deviations matter most at low speeds. At higher speeds, the stiffening effect of rotation increasingly dominates.
-
-Design data and numerical results are not included in this repository.
 
 ## Publication
 

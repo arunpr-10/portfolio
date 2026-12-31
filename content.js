@@ -2,11 +2,11 @@
 // A section stays hidden while its list is empty.
 const projects = [
   {
-    name: { en: "Autonomous Navigation System for a Quadruped Robot for Package Transportation", de: "Autonomes Navigationssystem für einen vierbeinigen Roboter zum Transport von Paketen" },
+    name: { en: "Autonomous Navigation System on a Quadruped Robot for Package Transportation", de: "Autonomes Navigationssystem auf einem vierbeinigen Roboter zum Transport von Paketen" },
     meta: { en: "October 2025 to February 2026 · Team lead, team of six", de: "Oktober 2025 bis Februar 2026 · Teamleitung, sechs Studenten" },
     text: {
-      en: "A navigation system that guides the four-legged robot Unitree Go2 across our campus to deliver mail. It fuses IMU and GNSS data for stable, straight walking and uses ultrasonic sensors and LiDAR to detect near and far obstacles.",
-      de: "Ein Navigationssystem für den vierbeinigen Roboter Unitree Go2, der Post über den Campus bringt. Mit IMU und GNSS läuft er stabil und gerade. Mit Ultraschall und LiDAR erkennt er nahe und weite Hindernisse."
+      en: "A navigation system that guides the four-legged robot Unitree Go2 across Technische Hochschule Deggendorf to deliver mail. It fuses IMU and GNSS data for stable, straight walking and uses ultrasonic sensors and LiDAR to detect near and far obstacles.",
+      de: "Ein Navigationssystem für den vierbeinigen Roboter Unitree Go2, der an der Technischen Hochschule Deggendorf Post bringt. Mit IMU und GNSS läuft er stabil und gerade. Mit Ultraschall und LiDAR erkennt er nahe und weite Hindernisse."
     },
     tools: "Unitree Go2, ESP32, Arduino (C++), LiDAR, IMU, GNSS",
     image: "projects/1-quadruped-robot/images/sensor-kit.png",
@@ -29,8 +29,8 @@ const projects = [
     name: { en: "Collapsible Core for Injection Molding", de: "Faltkern für das Spritzgießen" },
     meta: { en: "March 2025 to July 2025 · Team project · Grade 2.0", de: "März 2025 bis Juli 2025 · Teamprojekt · Note 2,0" },
     text: {
-      en: "A collapsible core for molding plastic parts with undercuts (internal locking edges). After molding, the core folds inwards and the part is ejected without damage, which allows faster production and a good surface finish. The core was modelled in IceSL with Lua, its movement was validated in SolidWorks, and a prototype was 3D printed on an FDM machine.",
-      de: "Ein Faltkern für Kunststoffteile mit Hinterschneidungen (Kanten auf der Innenseite). Nach dem Spritzgießen klappt der Kern nach innen und man kann das Teil ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. Der Kern wurde in IceSL mit Lua modelliert und die Bewegung in SolidWorks geprüft. Danach wurde ein Prototyp mit FDM-3D-Druck hergestellt."
+      en: "A collapsible core for molding plastic parts with undercuts (internal locking edges). After molding, the core folds inwards and the part is ejected without damage, which allows faster production and a good surface finish. The prototype was 3D printed on a Fused Deposition Modelling (FDM) machine.",
+      de: "Ein Faltkern für Kunststoffteile mit Hinterschneidungen (Kanten auf der Innenseite). Nach dem Spritzgießen klappt der Kern nach innen und man kann das Teil ohne Schäden herausnehmen. Das ermöglicht eine schnellere Produktion und eine gute Oberfläche. Der Prototyp wurde mit einem 3D-Drucker (Fused Deposition Modelling, FDM) hergestellt."
     },
     tools: { en: "SolidWorks, IceSL, Lua, engineering drawing, FDM 3D printing", de: "SolidWorks, IceSL, Lua, technische Zeichnungen, FDM-3D-Druck" },
     video: "projects/3-collapsible-core/images/core-ejection.mp4",

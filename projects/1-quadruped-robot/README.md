@@ -1,4 +1,4 @@
-# Autonomous Navigation System for a Quadruped Robot for Package Transportation
+# Autonomous Navigation System on a Quadruped Robot for Package Transportation
 
 **English** | [Deutsch](README.de.md)
 
@@ -26,7 +26,7 @@ I led a team of six students in developing a navigation system that guides a fou
 |---|---|
 | ![Sensors and controllers on a breadboard](images/sensor-kit.png) | ![Wiring diagram of the sensor kit](images/wiring-diagram.png) |
 
-The kit also includes a LiDAR sensor for detecting obstacles at longer distances and a camera module. The two programs below cover navigation with GPS, orientation and ultrasonic data.
+The kit also includes a LiDAR sensor for detecting obstacles at longer distances and a camera module.
 
 ## Code
 

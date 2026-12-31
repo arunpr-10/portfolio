@@ -16,7 +16,7 @@ I led a team of seven students in developing a simulator in which users cross a 
 
 - Three levels with increasing vehicle speed, traffic density and distraction
 - Full-body tracking without external trackers
-- Vehicles that follow checkpoints and appear and disappear at the ends of the road
+- Vehicles that follow checkpoints and respawn
 - Virtual pedestrians that find their own way using Unity's NavMesh
 - Coins that guide users along a safe path and count towards a score
 - Story scenes that explain the task in each level
@@ -46,8 +46,6 @@ These C# scripts control the simulation in Unity.
 | `code/Story` | Show the story text letter by letter in time with the voice recording |
 | `code/Player` | Save the position of the user and restore it after a scene change |
 
-The scripts are meant for reading. The complete Unity project is not part of this repository because of its size and the third-party assets.
-
 ## Credits
 
-The simulation uses third-party 3D models, animations and Unity assets, including Mixamo characters and a checkpoint-based car AI asset. They are not included in this repository.
+The simulation uses third-party 3D models, animations and Unity assets, including Mixamo characters and a checkpoint-based car AI asset.

@@ -1,11 +1,11 @@
-# Schwingungsanalyse von einem Verdichterrotor
+# Effect of Non-Uniform Blade Geometry on Vibration Characteristics of Compressor Rotor
 
 [English](README.md) | **Deutsch**
 
 Bachelorarbeit, CSIR-National Aerospace Laboratories, Abteilung für Antriebe, Bengaluru, Indien  
 Oktober 2021 bis Juni 2022
 
-In diesem Projekt wurde der Rotor von einem Axialverdichter untersucht. Das ist ein wichtiger Teil von einem Flugzeugtriebwerk. Die Frage war: Wie ändern sich die Schwingungen, wenn die Schaufeln nicht ganz genau gefertigt sind? Ich habe in einem Team von Studenten gearbeitet.
+In diesem Projekt wurde der Rotor von einem Axialverdichter untersucht. Das ist ein wichtiger Teil von einem Flugzeugtriebwerk. Die Frage war: Wie ändern sich die Schwingungen, wenn die Schaufeln nicht ganz genau gefertigt sind?
 
 **Programme:** CATIA V5, ANSYS Mechanical
 
@@ -28,8 +28,6 @@ Die Schwingungen wurden mit ANSYS Mechanical simuliert. Dabei wurde auch die Bel
 ## Ergebnis
 
 Die Abweichungen sind bei niedriger Drehzahl am wichtigsten. Bei hoher Drehzahl wird der Rotor durch die Drehung steifer. Deshalb haben die Abweichungen dann weniger Einfluss.
-
-Konstruktionsdaten und Zahlen aus der Simulation sind nicht in diesem Repository.
 
 ## Veröffentlichung
 

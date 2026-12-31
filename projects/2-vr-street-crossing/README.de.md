@@ -16,7 +16,7 @@ Ich habe ein Team von sieben Studenten geleitet. Das Team hat einen Simulator en
 
 - Es gibt drei Level. Die Autos werden schneller, der Verkehr wird dichter und es gibt mehr Ablenkung.
 - Das System erkennt die Bewegungen vom ganzen Körper ohne zusätzliche Geräte.
-- Die Autos folgen festen Punkten. Sie erscheinen und verschwinden am Ende der Straße.
+- Die Autos folgen festen Punkten und erscheinen danach wieder neu.
 - Virtuelle Fußgänger finden ihren Weg selbst. Dafür wird NavMesh von Unity benutzt.
 - Münzen zeigen den sicheren Weg über die Straße, und man bekommt für sie Punkte.
 - Kurze Szenen erklären die Aufgabe in jedem Level.
@@ -46,8 +46,6 @@ Diese C#-Skripte steuern die Simulation in Unity.
 | `code/Story` | Text Buchstabe für Buchstabe zeigen, passend zur Sprachaufnahme |
 | `code/Player` | Position der Person speichern und nach einem Szenenwechsel wieder laden |
 
-Die Skripte sind zum Lesen gedacht. Das ganze Unity-Projekt ist nicht hier, weil es sehr groß ist und Assets von anderen Anbietern enthält.
-
 ## Hinweis zu den Modellen
 
-Die Simulation benutzt 3D-Modelle, Animationen und Unity-Assets von anderen Anbietern, zum Beispiel Figuren von Mixamo und ein Asset für die Steuerung der Autos. Sie sind nicht in diesem Repository.
+Die Simulation benutzt 3D-Modelle, Animationen und Unity-Assets von anderen Anbietern, zum Beispiel Figuren von Mixamo und ein Asset für die Steuerung der Autos.

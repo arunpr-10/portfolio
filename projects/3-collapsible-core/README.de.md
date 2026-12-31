@@ -30,7 +30,7 @@ Der Kernstift bewegt sich zurück. Er hat schräge Flächen und zieht die Seiten
 |---|---|
 | ![Der Kern ist groß](images/core-expanded-cad.png) | ![Der Kern ist klein](images/core-collapsed-cad.png) |
 
-Auf beiden Bildern fehlt die obere Grundplatte. So sieht man die Öffnungen für die beweglichen Teile.
+Die Bilder zeigen die Öffnungen, in denen sich die Teile bewegen.
 
 Danach kann man das fertige Teil leicht herausnehmen. So ist die Produktion schneller, und die Oberfläche bleibt gut.
 
@@ -42,7 +42,7 @@ Der Prototyp wurde mit einem FDM-3D-Drucker gedruckt. Die Funktion vom Kern wurd
 
 ## Code
 
-Die Bauteile sind mit Lua-Skripten im CAD-Programm IceSL modelliert. Alle Maße sind Parameter. Man kann die Größe vom Kern mit Reglern ändern.
+Die Bauteile sind mit Lua-Skripten modelliert. IceSL ist eine Slicing-Software. Sie bereitet das Lua-Modell vor und teilt es für den 3D-Druck in Schichten. Alle Maße sind Parameter. Man kann die Größe vom Kern mit Reglern ändern.
 
 | Datei | Inhalt |
 |---|---|

@@ -1,4 +1,4 @@
-# Autonomes Navigationssystem für einen vierbeinigen Roboter zum Transport von Paketen
+# Autonomes Navigationssystem auf einem vierbeinigen Roboter zum Transport von Paketen
 
 [English](README.md) | **Deutsch**
 
@@ -26,7 +26,7 @@ Ich habe ein Team von sechs Studenten geleitet. Das Team hat ein Navigationssyst
 |---|---|
 | ![Sensoren und Controller auf einer Steckplatine](images/sensor-kit.png) | ![Schaltplan der Sensoren](images/wiring-diagram.png) |
 
-Es gibt auch einen LiDAR-Sensor und ein Kameramodul. Der LiDAR-Sensor erkennt Hindernisse, die weiter weg sind. Die zwei Programme unten benutzen GPS, Orientierung und Ultraschall.
+Es gibt auch einen LiDAR-Sensor und ein Kameramodul. Der LiDAR-Sensor erkennt Hindernisse, die weiter weg sind.
 
 ## Code
 

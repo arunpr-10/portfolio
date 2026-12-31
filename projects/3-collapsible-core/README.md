@@ -30,7 +30,7 @@ When the core pin moves back, its angled faces pull the side segments and slidin
 |---|---|
 | ![Core in the expanded position](images/core-expanded-cad.png) | ![Core in the collapsed position](images/core-collapsed-cad.png) |
 
-The upper base plate is hidden in both pictures, so that the slots for the segments are visible.
+The pictures show the slots for the movement of the segments.
 
 The finished part can then be removed easily. This allows faster production and a good surface finish.
 
@@ -42,7 +42,7 @@ The prototype was printed on an FDM machine. To check how the core works, its mo
 
 ## Code
 
-The parts are modelled with Lua scripts in the CAD program IceSL. All dimensions come from parameters, so the size of the core can be changed with sliders.
+The parts are modelled with Lua scripts. IceSL is a slicing software that prepares the Lua model and slices it into layers for 3D printing. All dimensions come from parameters, so the size of the core can be changed with sliders.
 
 | File | Contents |
 |---|---|
