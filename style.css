@@ -59,6 +59,8 @@ ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,
  .contact{font-size:1rem;column-gap:14px}
  .projects article{grid-template-columns:minmax(0,1fr);padding:32px 0}.projects article:nth-child(even)>:is(img,.clip){order:0}.projects :is(img,video){justify-self:start;max-height:300px}.projects video{justify-self:center;max-height:400px}
 }
+/* Skills: name on the left, entries on the right */
+@media(min-width:1000px){.skills article,#softskills{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:start}.skills{gap:22px}.skills h3{font-size:1rem;padding-top:7px}.skills .tags{margin-top:0}}
 /* Justified project texts; on phones the lines are too short for it */
 @media (min-width:700px){.projects p:not(.meta){text-align:justify;hyphens:auto;hyphenate-limit-chars:7 3 3}}
 @media print{.bar{display:none}}

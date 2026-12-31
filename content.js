@@ -42,8 +42,8 @@ const projects = [
     name: { en: "Micro-Electro-Mechanical System (MEMS) Microphone", de: "Mikrofon als mikroelektromechanisches System (MEMS)" },
     meta: { en: "October 2024 to January 2025 · Team of six", de: "Oktober 2024 bis Januar 2025 · Team mit sechs Studenten" },
     text: {
-      en: "A comparison of capacitive and piezoelectric microphones, the tiny sound sensors in phones and hearing aids, by sensitivity, noise, robustness and power consumption. This makes it easier to choose the right microphone for each device. The bending of a tiny cantilever beam under sound pressure was modelled in MATLAB.",
-      de: "Ein Vergleich von kapazitiven und piezoelektrischen Mikrofonen, zum Beispiel für Handys und Kopfhörer. Verglichen wurden Empfindlichkeit, Rauschen und Stromverbrauch. So kann man leichter das richtige Mikrofon für ein Gerät auswählen. In MATLAB wurde modelliert, wie sich ein kleiner Balken durch Schall bewegt."
+      en: "MEMS microphones are tiny sound sensors in phones and hearing aids. By comparing the sensitivity, noise, robustness and power consumption of the two main types, this project identified the right type for each use: capacitive for clear sound in phones and headphones, piezoelectric for robust devices in healthcare and aerospace. A MATLAB model shows how sound pressure bends a tiny cantilever beam.",
+      de: "MEMS-Mikrofone sind sehr kleine Mikrofone in Handys und Hörgeräten. In diesem Projekt wurden Empfindlichkeit, Rauschen, Robustheit und Stromverbrauch der zwei wichtigsten Arten verglichen. Das Ergebnis: Kapazitive Mikrofone passen gut zu Handys und Kopfhörern. Piezoelektrische Mikrofone sind robuster und passen gut zu Medizin und Luftfahrt. Ein Modell in MATLAB zeigt, wie Schall einen kleinen Balken bewegt."
     },
     tools: "MATLAB",
     video: "projects/4-mems-microphones/images/beam-wave.mp4",
@@ -90,37 +90,89 @@ const bachelorSubjects = [
 ];
 const skills = [
   {
-    group: { en: "Design and simulation", de: "Konstruktion und Simulation" },
+    group: { en: "CAD", de: "CAD" },
     items: [
-      { en: "CATIA V5", de: "CATIA V5" },
-      { en: "SolidWorks", de: "SolidWorks" },
-      { en: "IceSL (Lua)", de: "IceSL (Lua)" },
-      { en: "Technical drawings with GD&T", de: "Technische Zeichnungen mit GD&T" },
-      { en: "FDM 3D printing", de: "FDM-3D-Druck" },
-      { en: "ANSYS Mechanical", de: "ANSYS Mechanical" },
-      { en: "MATLAB", de: "MATLAB" }
+      { en: "CATIA V5 (incl. VBA macros)", de: "CATIA V5 (mit VBA-Makros)" },
+      { en: "Solid Edge", de: "Solid Edge" },
+      { en: "Onshape", de: "Onshape" },
+      { en: "Fusion 360", de: "Fusion 360" }
     ]
   },
   {
-    group: { en: "Programming and electronics", de: "Programmierung und Elektronik" },
+    group: { en: "Simulation and CAE", de: "Simulation und CAE" },
+    items: [
+      { en: "Ansys Mechanical", de: "Ansys Mechanical" },
+      { en: "HyperMesh", de: "HyperMesh" },
+      { en: "Modal analysis", de: "Modalanalyse" }
+    ]
+  },
+  {
+    group: { en: "Programming", de: "Programmierung" },
     items: [
       { en: "Arduino (C++)", de: "Arduino (C++)" },
-      { en: "ESP32", de: "ESP32" },
-      { en: "Sensors: IMU, GNSS, LiDAR, ultrasonic", de: "Sensoren: IMU, GNSS, LiDAR, Ultraschall" },
+      { en: "MATLAB", de: "MATLAB" },
+      { en: "HTML", de: "HTML" },
+      { en: "JavaScript", de: "JavaScript" },
+      { en: "Lua scripts", de: "Lua-Skripte" },
       { en: "VBA", de: "VBA" },
-      { en: "Unity", de: "Unity" },
-      { en: "AI coding agents", de: "KI-Programme für das Programmieren" }
+      { en: "AI coding agents (Google AI Studio, Claude)", de: "KI-Programme (Google AI Studio, Claude)" }
     ]
   },
   {
-    group: { en: "Quality and documentation", de: "Qualität und Dokumentation" },
+    group: { en: "Electronics", de: "Elektronik" },
     items: [
-      { en: "ISO 13485", de: "ISO 13485" },
-      { en: "SAP Engineering Control Center", de: "SAP Engineering Control Center" },
-      { en: "Microsoft Excel", de: "Microsoft Excel" },
-      { en: "Microsoft Word", de: "Microsoft Word" }
+      { en: "ESP32", de: "ESP32" },
+      { en: "NEO-6 GPS receiver", de: "GPS-Empfänger NEO-6" },
+      { en: "BNO055 orientation sensor", de: "Orientierungssensor BNO055" },
+      { en: "HC-SR04 ultrasonic sensors", de: "Ultraschallsensoren HC-SR04" },
+      { en: "OLED display", de: "OLED-Display" }
     ]
   },
+  {
+    group: { en: "Virtual reality", de: "Virtual Reality" },
+    items: [
+      { en: "Unity", de: "Unity" },
+      { en: "Meta Quest 3", de: "Meta Quest 3" },
+      { en: "Meta XR SDK", de: "Meta XR SDK" },
+      { en: "Blender", de: "Blender" }
+    ]
+  },
+  {
+    group: { en: "3D printing", de: "3D-Druck" },
+    items: [
+      { en: "FDM 3D printing", de: "FDM-3D-Druck" },
+      { en: "IceSL", de: "IceSL" }
+    ]
+  },
+  {
+    group: { en: "Technical documentation", de: "Technische Dokumentation" },
+    items: [
+      { en: "Technical drawings with GD&T", de: "Technische Zeichnungen mit GD&T" }
+    ]
+  },
+  {
+    group: { en: "Quality", de: "Qualität" },
+    items: [
+      { en: "ISO 13485", de: "ISO 13485" }
+    ]
+  },
+  {
+    group: { en: "Software", de: "Software" },
+    items: [
+      { en: "SAP Engineering Control Center", de: "SAP Engineering Control Center" },
+      { en: "Microsoft Excel", de: "Microsoft Excel" },
+      { en: "Microsoft Word", de: "Microsoft Word" },
+      { en: "Microsoft PowerPoint", de: "Microsoft PowerPoint" }
+    ]
+  },
+  {
+    group: { en: "Languages", de: "Sprachen" },
+    items: [
+      { en: "English: fluent (C1)", de: "Englisch: fließend (C1)" },
+      { en: "German: B1", de: "Deutsch: B1" },
+      { en: "Tamil: native", de: "Tamil: Muttersprache" }
+    ]
+  }
 ];
 
 const softSkills = [

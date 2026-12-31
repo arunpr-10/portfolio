@@ -6,13 +6,19 @@ Studienprojekt, Technische Hochschule Deggendorf, Deutschland
 Fallstudie: Mechatronische Systemsimulation, Oktober 2024 bis Januar 2025  
 Teamprojekt
 
-MEMS-Mikrofone sind sehr kleine Mikrofone auf einem Chip. Man findet sie in Handys, Kopfhörern und Hörgeräten. In diesem Projekt hat ein Team von sechs Studenten die zwei wichtigsten Arten verglichen und untersucht, wie man sie verbessern kann.
+MEMS-Mikrofone sind sehr kleine Mikrofone auf einem Chip. Man findet sie in Handys, Kopfhörern und Hörgeräten. In diesem Projekt wurde untersucht, welche Art für welche Anwendung passt. Dafür hat ein Team von sechs Studenten kapazitive und piezoelektrische Mikrofone verglichen: Empfindlichkeit, Rauschen, Robustheit und Stromverbrauch. Das Team hat auch untersucht, wie man sie verbessern kann.
 
 | | Kapazitiv | Piezoelektrisch |
 |---|---|---|
 | So funktioniert es | Der Schall bewegt eine dünne Membran und ändert die Kapazität | Der Schall verbiegt ein Material, und es entsteht eine Spannung |
 | Vorteile | Empfindlich, wenig Rauschen, bewährte Technik | Robust, gut für Geräte mit Batterie |
 | Nachteile | Empfindlich gegen Staub und Feuchtigkeit, braucht zusätzliche Spannung | Schwächeres Signal, mehr eigenes Rauschen |
+
+## Ergebnis
+
+- Kapazitive Mikrofone sind empfindlich und rauschen wenig. Sie passen gut für Handys und Kopfhörer.
+- Piezoelektrische Mikrofone sind robuster. Sie passen gut für Medizin und Luftfahrt.
+- Neue Materialien wie Graphen und Siliziumkarbid und bessere Gehäuse können die Mikrofone noch besser machen.
 
 ## Simulation
 

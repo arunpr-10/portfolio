@@ -6,13 +6,19 @@ Study project, Technische Hochschule Deggendorf, Germany
 Case Study: Mechatronic System Simulation, October 2024 to January 2025  
 Team project
 
-MEMS microphones are tiny sound sensors made on silicon chips. They are used in phones, headphones and hearing aids. In this project, a team of six compared the two main types and examined how they can be improved.
+MEMS microphones are tiny sound sensors made on silicon chips. They are used in phones, headphones and hearing aids. This project identified the right type for each application by comparing the two main types, capacitive and piezoelectric, in terms of sensitivity, noise, robustness and power consumption. A team of six also examined how they can be improved.
 
 | | Capacitive | Piezoelectric |
 |---|---|---|
 | How it works | Sound moves a thin diaphragm and changes the capacitance | Sound bends a material that produces a voltage |
 | Strengths | Sensitive, low noise, mature technology | Robust, suitable for battery-powered devices |
 | Weaknesses | Sensitive to dust and humidity, needs an extra voltage | Weaker signal, more noise of its own |
+
+## Result
+
+- Capacitive microphones are sensitive with little noise, so they suit phones and headphones.
+- Piezoelectric microphones are more robust and suit special fields such as healthcare and aerospace.
+- New materials such as graphene and silicon carbide, as well as better packaging, can improve them further.
 
 ## Simulation
 
