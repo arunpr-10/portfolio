@@ -75,3 +75,6 @@ ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,
  section article:has(>.date):first-of-type{padding-top:36px}
  #experience article>p:not(.date){justify-self:start}
 }
+/* Profile drawing */
+#profile{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:center}#profile svg{width:100%;height:auto;display:block}#profile ol{display:block;list-style:none;padding:0;margin:0;counter-reset:n}#profile li{display:block;border:0;position:relative;padding:0 0 0 44px;margin:0 0 24px;counter-increment:n}#profile li:last-child{margin:0}#profile li::before{content:counter(n);position:absolute;left:0;top:0;width:28px;height:28px;border:1.6px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:.95rem;line-height:1}#profile h3{font-size:1.0625rem;line-height:30px}#profile li p{font-size:1rem;line-height:1.45;color:var(--soft);margin:2px 0 0}
+@media(max-width:900px){#profile{grid-template-columns:1fr;gap:26px}#profile .num{transform-box:fill-box;transform-origin:center;transform:scale(1.25)}}
